@@ -543,6 +543,13 @@ export default function HomeClient() {
 
     return (
         <>
+            <style>{`
+                @media (max-width: 539px) {
+                    .tm-premium-hero .tm-premium-visual img {
+                        height: auto !important;
+                    }
+                }
+            `}</style>
             {/* Matrix Background */}
             <MatrixBackground opacity={0.08} speed={1} density={1} />
 
@@ -596,7 +603,7 @@ export default function HomeClient() {
                             </div>
                             <div className="tm-premium-visual relative z-10">
                                 <img
-                                    src="/home/scanner-social-proof-top.jpg"
+                                    src="/home/scanner-social-proof-top.jpg" width={1080} height={786} loading="eager" decoding="async" fetchPriority="high"
                                     alt="Scanner RTP Mega888 dengan bacaan simulasi"
                                     className="w-full rounded-[26px] border border-white/10 object-cover shadow-[0_22px_70px_rgba(0,0,0,0.38)]"
                                 />
@@ -835,7 +842,7 @@ export default function HomeClient() {
                                         {/* Win Image */}
                                         <div className="relative aspect-[4/3] overflow-hidden">
                                             <img 
-                                                src={win.img} 
+                                                src={win.img} width={591} height={1280} loading="lazy" decoding="async" fetchPriority="low" 
                                                 alt={win.alt}
                                                 className="w-full h-full object-cover transition-transform duration-500 group-hover/win:scale-110"
                                             />
@@ -880,7 +887,7 @@ export default function HomeClient() {
                                     >
                                         <div className="relative aspect-[4/3] overflow-hidden">
                                             <img 
-                                                src={win.img} 
+                                                src={win.img} width={591} height={1280} loading="lazy" decoding="async" fetchPriority="low" 
                                                 alt={win.alt}
                                                 className="w-full h-full object-cover transition-transform duration-500 group-hover/win:scale-110"
                                             />
