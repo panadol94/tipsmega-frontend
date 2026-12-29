@@ -2,23 +2,22 @@ import Link from "next/link";
 import SharedPageNav from "../ui/SharedPageNav";
 
 export const metadata = {
-  title: "Help & Panduan RTP Scanner Mega888 | FAQ & Cara Guna",
-  description:
-    "Jawapan untuk soalan biasa tentang cara guna RTP Scanner dan konsep RTP untuk permainan Mega888. Panduan scan, baca keputusan, dan FAQ asas.",
+  title: "Bantuan Scanner RTP Mega888 dan Format ID",
+  description: "Semak format ID 12 digit, punca butang START SCAN belum aktif, tempoh menunggu dan cara membaca simulasi RTP berdasarkan katalog permainan.",
   alternates: { canonical: "https://tipsmega888.com/help" },
   openGraph: {
-    title: "Help & Panduan RTP Scanner | TipsMega888",
-    description: "Jawapan soalan biasa tentang cara guna RTP Scanner dan konsep RTP Mega888.",
+    title: "Bantuan Scanner RTP Mega888 dan Format ID | TipsMega888",
+    description: "Semak format ID 12 digit, punca butang START SCAN belum aktif, tempoh menunggu dan cara membaca simulasi RTP berdasarkan katalog permainan.",
     url: "https://tipsmega888.com/help",
-    siteName: "TipsMega AI Scanner",
+    siteName: "TipsMega888",
     locale: "ms_MY",
     type: "website",
-    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "TipsMega888 Help Guide" }],
+    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "Bantuan Scanner RTP Mega888 dan Format ID | TipsMega888" }],
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Help & Panduan RTP Scanner | TipsMega888",
-    description: "Panduan lengkap cara guna RTP Scanner dan konsep RTP Mega888.",
+    card: "summary_large_image" as const,
+    title: "Bantuan Scanner RTP Mega888 dan Format ID | TipsMega888",
+    description: "Semak format ID 12 digit, punca butang START SCAN belum aktif, tempoh menunggu dan cara membaca simulasi RTP berdasarkan katalog permainan.",
     images: ["/og-image.webp"],
   },
   robots: {
@@ -31,15 +30,15 @@ export const metadata = {
 const HELP_FAQS = [
   {
     q: "Apa itu RTP?",
-    a: "RTP (Return to Player) adalah peratus payout sesuatu game. Semakin tinggi RTP, semakin banyak pemain boleh menang dalam jangka panjang.",
+    a: "RTP (Return to Player) menerangkan purata pulangan teori bagi jumlah pertaruhan dalam jangka panjang. Misalnya, RTP teori 95% tidak bermakna 95 daripada setiap 100 putaran akan menang. Kekerapan menang dan nilai setiap bayaran ialah dua ukuran berbeza. Dua permainan dengan purata teori yang sama juga boleh mempunyai agihan pulangan yang berlainan.",
   },
   {
-    q: "Bagaimana AI Scanner berfungsi?",
-    a: "AI menganalisis pattern game dan memberikan estimation RTP berdasarkan data dari servers Mega888.",
+    q: "Dari mana datangnya bacaan scanner?",
+    a: "Scanner menggunakan katalog permainan untuk menghasilkan simulasi rujukan. Ia tidak menerima data langsung daripada operator atau membaca keputusan putaran pada akaun anda. Perubahan bacaan tidak menunjukkan bahawa seseorang akan menang dan tidak menentukan waktu untuk bermain. Perhatikan nama permainan dan julat rujukannya. Jika anda membandingkan dua tangkap layar, semak bahawa kedua-duanya memaparkan tajuk yang sama. Masa pada tangkap layar hanya menunjukkan bila paparan itu dilihat.",
   },
   {
-    q: "Berapa lama cooldown?",
-    a: "Cooldown adalah 2 minit antara setiap scan untuk mengelakkan abuse sistem.",
+    q: "Mengapa butang START SCAN belum aktif?",
+    a: "Butang kekal tidak aktif jika format ID belum lengkap, imbasan masih berjalan atau tempoh menunggu dua minit belum tamat. Semak kiraan digit di sebelah medan ID. Jika pemasa dipaparkan, tunggu sehingga kiraan tamat. Anda tidak perlu menekan butang berulang kali. Jika masalah kekal, catat jenis pelayar, waktu kejadian dan teks ralat pada skrin. Lindungi nombor ID dalam tangkap layar sebelum berkongsi maklumat dengan sokongan.",
   },
 ];
 
@@ -94,7 +93,7 @@ export default function HelpPage() {
                             Help &amp; Panduan
                         </h1>
                         <p>
-                            Jawapan untuk soalan paling biasa tentang cara guna AI Scanner dan konsep RTP untuk permainan Mega888.
+                            Semak syarat input di halaman utama dan lihat cara mentafsir bacaan scanner RTP Mega888.
                         </p>
                     </div>
 
@@ -107,7 +106,7 @@ export default function HelpPage() {
                             className="text-lg font-bold mb-4 flex items-center gap-2"
                             style={{ color: "#fca5a5" }}
                         >
-                            📡 Cara Guna AI RTP Scanner
+                            📡 Cara Guna Scanner RTP
                         </h2>
                         <ol className="space-y-3" style={{ color: "rgba(255,255,255,0.75)" }}>
                             <li className="flex gap-3 items-start">
@@ -124,7 +123,7 @@ export default function HelpPage() {
                                 <div>
                                     <p className="font-semibold text-white">Masukkan ID Mega888 Anda</p>
                                     <p className="text-sm" style={{ color: "rgba(255,255,255,0.5)" }}>
-                                        Format: 12 digit (contoh: 123456789012 atau 091234567890)
+                                        Gunakan 12 digit bermula dengan 1, 2 atau 09. Kekalkan sifar pertama jika ID bermula dengan 09. Jangan masukkan kata laluan atau kod pengesahan.
                                     </p>
                                 </div>
                             </li>
@@ -142,7 +141,7 @@ export default function HelpPage() {
                                 <div>
                                     <p className="font-semibold text-white">Tekan &ldquo;START SCAN&rdquo;</p>
                                     <p className="text-sm" style={{ color: "rgba(255,255,255,0.5)" }}>
-                                        Tunggu 3-5 saat untuk analisis AI
+                                        Tunggu sehingga imbasan selesai. Status Ready menunjukkan format ID diterima. Status ini tidak mengesahkan identiti pemilik akaun.
                                     </p>
                                 </div>
                             </li>
@@ -158,9 +157,9 @@ export default function HelpPage() {
                                     3
                                 </span>
                                 <div>
-                                    <p className="font-semibold text-white">Lihat Keputusan RTP</p>
+                                    <p className="font-semibold text-white">Baca simulasi RTP</p>
                                     <p className="text-sm" style={{ color: "rgba(255,255,255,0.5)" }}>
-                                        Overall RTP dan senarai games dengan RTP tertinggi
+                                        Bacaan keseluruhan dan angka bagi setiap permainan merujuk kepada simulasi katalog. Jika dua permainan menunjukkan nilai yang sama, keputusan setiap sesi masih boleh berbeza.
                                     </p>
                                 </div>
                             </li>

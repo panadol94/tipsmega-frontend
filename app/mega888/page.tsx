@@ -5,25 +5,12 @@ import HubGuide from "./HubGuide";
 import SharedPageNav from "../ui/SharedPageNav";
 
 export const metadata = {
-  title: "Mega888 Malaysia 2026 | Login, Download, RTP & Trusted Company",
-  description:
-    "Panduan Mega888 Malaysia: selesaikan masalah login dan pemasangan, fahami bacaan scanner serta semak company. Pilih panduan lengkap mengikut masalah.",
-  keywords: [
-    "mega888 malaysia 2026",
-    "mega888 login",
-    "mega888 register",
-    "mega888 download apk",
-    "mega888 ios",
-    "mega888 android",
-    "mega888 rtp live",
-    "mega888 trusted agent",
-    "mega888 withdraw",
-    "tips mega888",
-  ],
+  title: "Panduan Mega888 Malaysia dan Bantuan Akaun",
+  description: "Cari panduan Mega888 untuk masalah akaun dan telefon. Fahami bacaan scanner RTP, semakan syarikat dan batas maklumat yang dipaparkan.",
   alternates: { canonical: "https://tipsmega888.com/mega888" },
   openGraph: {
-    title: "Mega888 Malaysia 2026 | Hub Panduan Lengkap",
-    description: "Panduan Mega888: login, connection failed, amaran pengesahan iPhone dan telefon panas. Semak autofill login selepas reset serta rekod akaun yang dipilih tanpa berkongsi rahsia.",
+    title: "Panduan Mega888 Malaysia dan Bantuan Akaun",
+    description: "Cari panduan Mega888 untuk masalah akaun dan telefon. Fahami bacaan scanner RTP, semakan syarikat dan batas maklumat yang dipaparkan.",
     url: "https://tipsmega888.com/mega888",
     siteName: "TipsMega888",
     locale: "ms_MY",
@@ -39,8 +26,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mega888 Malaysia 2026 | Hub Panduan Lengkap",
-    description: "Panduan Mega888: login, connection failed, amaran pengesahan iPhone dan telefon panas. Semak autofill login selepas reset serta rekod akaun yang dipilih tanpa berkongsi rahsia.",
+    title: "Panduan Mega888 Malaysia dan Bantuan Akaun",
+    description: "Cari panduan Mega888 untuk masalah akaun dan telefon. Fahami bacaan scanner RTP, semakan syarikat dan batas maklumat yang dipaparkan.",
     images: ["https://tipsmega888.com/hub/mega888-panduan-visual.webp"],
   },
   robots: {
@@ -80,17 +67,17 @@ const HUB_LINKS = [
   {
     title: "Download iOS Terbaru (iPhone/iPad)",
     href: "/blog/mega888-download-ios-terbaru-2026",
-    note: "Panduan trust profile dan penyelesaian error biasa.",
+    note: "Kenali amaran aplikasi dan semakan profil pada iPhone.",
   },
   {
-    title: "RTP Live Malaysia 2026",
+    title: "Semakan Label RTP Live",
     href: "/blog/mega888-rtp-live-malaysia-2026",
     note: "Fahami RTP teori dan batas bacaan scanner indikatif.",
   },
   {
     title: "Withdraw Cepat Malaysia",
     href: "/blog/mega888-withdraw-cepat-malaysia-2026",
-    note: "Kurangkan reject dan percepat proses payout.",
+    note: "Bezakan status permohonan dan bukti transaksi.",
   },
   {
     title: "Trusted Agent Malaysia",
@@ -134,7 +121,7 @@ const FAQS = [
     a: "Biasanya pengguna akan mula dengan mencari panduan daftar akaun, kemudian download aplikasi yang sesuai untuk Android atau iPhone, semak panduan login, dan baca tips keselamatan sebelum terus bermain.",
   },
   {
-    q: "Perlu ke semak RTP live dulu?",
+    q: "Perlu ke semak simulasi RTP dulu?",
     a: "Tidak wajib. Scanner TipsMega888 ialah rujukan indikatif, bukan data RNG operator atau ramalan kemenangan. Baca metodologi dan limitasinya sebelum mentafsir keputusan.",
   },
   {
@@ -217,7 +204,7 @@ export default function Mega888HubPage() {
           <p style={{ color: "#94a3b8", lineHeight: 1.8, maxWidth: 860, margin: 0 }}>
             Kalau anda cari maklumat paling penting tentang <strong>Mega888 Malaysia</strong>, ini ialah halaman rujukan utama.
             Dalam satu tempat, anda boleh terus pergi ke panduan login, cara daftar akaun baru, download Android APK,
-            setup iPhone atau iPad, semak RTP live, pilih trusted agent, dan faham aliran asas dengan lebih tersusun.
+            setup iPhone atau iPad, semak simulasi RTP, pilih trusted agent, dan faham aliran asas dengan lebih tersusun.
           </p>
         </header>
 
@@ -270,7 +257,7 @@ export default function Mega888HubPage() {
           <p style={{ margin: 0, fontWeight: 800 }}>💡 Quick route untuk pengguna baru</p>
           <p style={{ margin: "8px 0 12px", color: "#cbd5e1", lineHeight: 1.8 }}>
             Kalau anda baru nak mula, susunan paling mudah ialah: baca panduan daftar akaun, pilih panduan download ikut device,
-            semak trusted agent, kemudian baru gunakan <Link href="/" style={{ color: "#ff6b6b" }}>AI Scanner</Link> untuk rujuk RTP live semasa.
+            semak trusted agent, kemudian baru gunakan <Link href="/" style={{ color: "#ff6b6b" }}>Scanner RTP</Link> untuk memahami simulasi RTP.
           </p>
           <Link
             href="/"
@@ -307,7 +294,7 @@ export default function Mega888HubPage() {
             <h2 style={{ fontSize: "1.15rem", fontWeight: 800, marginTop: 0 }}>Kenapa orang cari Mega888?</h2>
             <p style={{ color: "#cbd5e1", lineHeight: 1.8, marginBottom: 0 }}>
               Kebanyakan carian berkisar pada lima intent utama: <strong>login</strong>, <strong>register</strong>,
-              <strong> download APK</strong>, <strong>RTP live</strong>, dan <strong>trusted agent</strong>.
+              <strong> download APK</strong>, <strong>simulasi RTP</strong>, dan <strong>trusted agent</strong>.
               Sebab itu halaman hub ini menyusun semua topik tersebut secara terus tanpa memaksa pengguna melompat terlalu banyak kali.
             </p>
           </article>
@@ -339,8 +326,8 @@ export default function Mega888HubPage() {
             <p>
               Atas sebab itu, lebih selamat jika anda gunakan satu flow yang tersusun. Mula dengan artikel daftar atau login.
               Lepas itu, pilih panduan download mengikut peranti — Android atau iPhone. Seterusnya, semak halaman trusted agent dan rujuk FAQ.
-              Bila semua asas sudah jelas, barulah gunakan halaman seperti <Link href="/blog/mega888-rtp-live-malaysia-2026" style={{ color: "#38bdf8" }}>RTP Live Malaysia 2026</Link>
-              {" "}atau AI Scanner untuk semakan tambahan.
+              Bila semua asas sudah jelas, barulah gunakan halaman seperti <Link href="/blog/mega888-rtp-live-malaysia-2026" style={{ color: "#38bdf8" }}>Semakan Label RTP Live</Link>
+              {" "}atau scanner untuk semakan simulasi.
             </p>
             <p>
               Jika bantuan asas tidak menyelesaikan masalah, catat mesej ralat dan jenis peranti sebelum menghubungi sokongan.

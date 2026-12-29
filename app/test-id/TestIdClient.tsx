@@ -29,7 +29,7 @@ export default function TestIdClient() {
           <div className="inline-flex items-center space-x-2 bg-red-950/40 border border-red-500/30 px-3 py-1 rounded-full mb-6 relative overflow-hidden group">
             <div className="absolute inset-0 bg-gradient-to-r from-red-600/0 via-red-600/10 to-red-600/0 translate-x-[-100%] animate-[shimmer_2s_infinite]" />
             <Gamepad2 className="w-4 h-4 text-red-500" />
-            <span className="text-sm font-medium text-red-100">Official Demo Server 2026</span>
+            <span className="text-sm font-medium text-red-100">Contoh Akaun Demo</span>
           </div>
 
           <h1 className="text-4xl md:text-5xl font-extrabold mb-4 tracking-tight">
@@ -37,14 +37,14 @@ export default function TestIdClient() {
               Test ID Mega888
             </span>{" "}
             <br className="md:hidden" />
-            Percuma 2026
+            Panduan Demo
           </h1>
 
           <p className="text-gray-300 max-w-2xl mx-auto mb-8 text-lg leading-relaxed">
-            Dapatkan pengalaman penuh Mega888 tanpa deposit! Gunakan akaun demo rasmi untuk mencuba sistem <strong>RTP Scanner AI</strong> kami secara percuma.
+            Jadual di bawah menunjukkan contoh ID demo dan maksud statusnya. Nama pengguna demo mengandungi huruf, manakala <strong>scanner RTP</strong> di halaman utama memerlukan ID 12 digit. Kedua-dua medan menggunakan format berbeza.
           </p>
 
-          {/* Test ID Live Allocation Card */}
+          {/* Example ID card */}
           <div className="w-full relative p-[1px] rounded-2xl bg-gradient-to-b from-red-500/30 to-black mb-8 shadow-2xl">
             <div className="bg-zinc-950/90 rounded-2xl p-6 md:p-8 backdrop-blur-sm border border-white/5">
               <h2 className="text-2xl font-bold mb-6 text-white flex items-center justify-center gap-2">
@@ -52,7 +52,7 @@ export default function TestIdClient() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
                 </span>
-                Live Allocation Test ID
+                Contoh Status Test ID
               </h2>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6 text-left">
@@ -61,7 +61,7 @@ export default function TestIdClient() {
                   <table className="w-full text-sm">
                     <thead>
                       <tr className="bg-red-950/50 border-b border-red-900/30 text-red-200">
-                        <th className="px-4 py-3 font-semibold text-left">Username (Pilih Satu)</th>
+                        <th className="px-4 py-3 font-semibold text-left">Contoh ID</th>
                         <th className="px-4 py-3 font-semibold text-right">Status</th>
                       </tr>
                     </thead>
@@ -81,14 +81,14 @@ export default function TestIdClient() {
                     </tbody>
                   </table>
                   <div className="text-xs text-center p-2 text-gray-500 italic border-t border-white/5">
-                    *Username lain dari test1000 hingga test9999 juga boleh dicuba.
+                    Label AVAILABLE dan IN USE ialah contoh tetap. Jadual ini tidak menyemak ketersediaan akaun secara langsung.
                   </div>
                 </div>
 
                 {/* Password Box */}
                 <div className="flex flex-col gap-4">
                   <div className="bg-indigo-950/30 border border-indigo-500/20 rounded-xl p-6 flex flex-col items-center justify-center text-center flex-1">
-                    <p className="text-gray-400 text-sm mb-2">Password Untuk Semua Test ID:</p>
+                    <p className="text-gray-400 text-sm mb-2">Contoh kata laluan demo</p>
                     <div className="w-full bg-black border border-white/10 rounded-lg py-3 font-mono text-2xl tracking-widest text-indigo-300 font-bold">
                       Aa1234
                     </div>
@@ -96,7 +96,7 @@ export default function TestIdClient() {
                   <div className="bg-yellow-950/30 border border-yellow-500/20 rounded-xl p-4 flex items-start gap-3">
                     <AlertTriangle className="w-5 h-5 text-yellow-500 shrink-0 mt-0.5" />
                     <p className="text-xs text-yellow-200/80">
-                      <strong>Amaran Keras:</strong> Wang dalam Test ID adalah kredit virtual semata-mata. Semua kemenangan dan Jackpot dari akaun test <strong>TIDAK BOLEH DICUCI</strong>.
+                      <strong>Kredit demo</strong> hanya untuk simulasi dan <strong>tidak boleh dikeluarkan</strong>. Kata laluan contoh di atas tidak mengesahkan akses ke mana-mana akaun. Jangan gunakan semula kata laluan contoh untuk akaun peribadi.
                     </p>
                   </div>
                 </div>
@@ -104,17 +104,17 @@ export default function TestIdClient() {
             </div>
           </div>
 
-          {/* Conversion Trap CTA */}
+          {/* Directory link */}
           <div className="w-full relative group">
             <div className="absolute -inset-1 bg-gradient-to-r from-red-600 to-purple-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200" />
             <div className="relative bg-zinc-900/80 border border-white/10 rounded-2xl p-8 backdrop-blur-xl">
               <div className="flex flex-col items-center text-center">
                 <ShieldCheck className="w-12 h-12 text-green-400 mb-4" />
                 <h3 className="text-2xl md:text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-400 mb-3">
-                  Sudah Pandai Guna Scanner?
+                  Apa maksud label Trusted?
                 </h3>
                 <p className="text-gray-300 mb-8 max-w-xl">
-                  Test ID hanya membuang masa jika anda mula pecah cip Mega888. Gunakan kepakaran anda daftar ID sebenar dan mula cuci kemenangan sebenar <strong>seratus peratus dijamin bayar</strong>.
+                  Direktori Trusted menyenaraikan syarikat untuk rujukan. Penyenaraian tidak mengesahkan lesen atau identiti wakil. Keputusan demo dan bacaan scanner berasaskan katalog <strong>tidak menjamin kemenangan atau pembayaran</strong>.
                 </p>
                 
                 <Link
@@ -123,15 +123,15 @@ export default function TestIdClient() {
                 >
                   <div className="absolute inset-x-0 h-[2px] top-0 bg-gradient-to-r from-transparent via-white/40 to-transparent" />
                   <span className="flex items-center gap-2 text-lg">
-                    Daftar Original Agent Sekarang
+                    Lihat Direktori Syarikat
                     <ArrowRight className="w-5 h-5" />
                   </span>
                 </Link>
                 
                 <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-xs font-semibold text-gray-500">
-                  <span className="flex items-center gap-1"><CheckCircle2 className="w-3 h-3 text-green-500"/> RM5 Minimum Deposit</span>
-                  <span className="flex items-center gap-1"><CheckCircle2 className="w-3 h-3 text-green-500"/> Auto Cuci 2 Minit</span>
-                  <span className="flex items-center gap-1"><Star className="w-3 h-3 text-yellow-500 fill-yellow-500"/> Dipercayai 120,000+ Ahli</span>
+                  <span className="flex items-center gap-1"><CheckCircle2 className="w-3 h-3 text-green-500"/> Semak identiti</span>
+                  <span className="flex items-center gap-1"><CheckCircle2 className="w-3 h-3 text-green-500"/> Semak domain</span>
+                  <span className="flex items-center gap-1"><Star className="w-3 h-3 text-yellow-500 fill-yellow-500"/> Lindungi maklumat akaun</span>
                 </div>
               </div>
             </div>

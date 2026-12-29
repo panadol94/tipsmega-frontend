@@ -5,26 +5,12 @@ import SharedPageNav from "./ui/SharedPageNav";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Scanner Mega888 Malaysia 2026 | Bacaan Indikatif",
-  description:
-    "Scanner Mega888 dengan bacaan indikatif berasaskan katalog, bukan data langsung operator. Baca metodologi, panduan game dan semakan Trusted Company.",
-  keywords: [
-    "tips mega888",
-    "tipsmega888",
-    "scanner mega888",
-    "rtp mega888",
-    "rtp mega888 live malaysia",
-    "mega888 scanner ai",
-    "download apk mega888",
-    "mega888 trusted company",
-    "mega888 trusted agent",
-    "mega888 rtp live",
-  ],
+  title: "Scanner RTP Slot Mega888 Malaysia | Simulasi Katalog",
+  description: "Semak simulasi RTP slot Mega888 berdasarkan julat katalog. Baca cara tafsir bacaan dan semak direktori Trusted Company untuk pengguna Malaysia.",
   openGraph: {
-    title: "Scanner Mega888 Malaysia 2026 | Bacaan Indikatif",
-    description:
-      "Fahami bacaan scanner indikatif berasaskan katalog serta batasannya. Bukan data langsung operator atau ramalan kemenangan.",
-    url: "https://tipsmega888.com",
+    title: "Scanner RTP Slot Mega888 Malaysia | Simulasi Katalog",
+    description: "Semak simulasi RTP slot Mega888 berdasarkan julat katalog. Baca cara tafsir bacaan dan semak direktori Trusted Company untuk pengguna Malaysia.",
+    url: "https://tipsmega888.com/",
     siteName: "Tips Mega888",
     locale: "ms_MY",
     type: "website",
@@ -39,13 +25,12 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image" as const,
-    title: "Scanner Mega888 Malaysia 2026 | Bacaan Indikatif",
-    description:
-      "Fahami bacaan scanner indikatif berasaskan katalog serta batasannya. Bukan data langsung operator atau ramalan kemenangan.",
+    title: "Scanner RTP Slot Mega888 Malaysia | Simulasi Katalog",
+    description: "Semak simulasi RTP slot Mega888 berdasarkan julat katalog. Baca cara tafsir bacaan dan semak direktori Trusted Company untuk pengguna Malaysia.",
     images: ["https://tipsmega888.com/wins/win-4.jpg"],
   },
   alternates: {
-    canonical: "https://tipsmega888.com",
+    canonical: "https://tipsmega888.com/",
   },
 };
 
@@ -60,7 +45,7 @@ export default function Page() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://tipsmega888.com" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://tipsmega888.com/" },
             ],
           }),
         }}
@@ -75,7 +60,7 @@ export default function Page() {
             "@type": "ImageGallery",
             name: "Mega888 Community Wins",
             description: "Koleksi kemenangan ahli komuniti Mega888 Malaysia - big wins, jackpots, dan testimonials.",
-            url: "https://tipsmega888.com",
+            url: "https://tipsmega888.com/",
             image: [
               {
                 "@type": "ImageObject",
@@ -116,11 +101,19 @@ export default function Page() {
       {/* Homepage FAQPage schema */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify({
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [{"@type": "Question", "name": "Apa itu Tips Mega888?", "acceptedAnswer": {"@type": "Answer", "text": "Tips Mega888 ialah platform rujukan yang menyediakan simulasi semakan RTP, senarai trusted agent dan panduan permainan. Paparan scanner ialah output indikatif, bukan data langsung daripada operator atau RNG permainan."}}, {"@type": "Question", "name": "Bagaimana cara guna RTP Scanner Mega888?", "acceptedAnswer": {"@type": "Answer", "text": "Masukkan ID pada bahagian Scanner untuk melihat paparan indikatif dalam julat rujukan katalog. Gunakan hasil untuk perbandingan sahaja dan bukan sebagai ramalan atau jaminan kemenangan."}}, {"@type": "Question", "name": "Adakah Tips Mega888 selamat digunakan?", "acceptedAnswer": {"@type": "Answer", "text": "Ya, tipsmega888.com adalah laman rujukan maklumat sahaja. Kami tidak memerlukan maklumat peribadi atau data akaun anda. Platform ini hanya menyediakan data RTP dan panduan permainan untuk tatapan umum."}}, {"@type": "Question", "name": "Apa itu trusted agent Mega888?", "acceptedAnswer": {"@type": "Answer", "text": "Trusted agent Mega888 adalah ejen yang telah disahkan mempunyai rekod pembayaran yang baik, respon pantas, dan reputasi positif dalam komuniti. Senarai trusted agent kami dikemaskini secara berkala berdasarkan maklum balas komuniti."}}, {"@type": "Question", "name": "Boleh saya percayai bacaan RTP dari scanner ini?", "acceptedAnswer": {"@type": "Answer", "text": "Bacaan scanner ialah output indikatif dalam julat yang dikonfigurasikan oleh TipsMega888. Ia bukan data operator, audit bebas atau jaminan keputusan permainan."}}]
-        })}}
+          "@type": "WebApplication",
+          "@id": "https://tipsmega888.com/#scanner",
+          url: "https://tipsmega888.com/",
+          name: "Scanner RTP Slot Mega888 Malaysia",
+          inLanguage: "ms-MY",
+          applicationCategory: "UtilitiesApplication",
+          operatingSystem: "Web",
+          description: "Simulasi julat RTP berdasarkan katalog TipsMega888. Tiada data langsung daripada operator dan tiada ramalan keputusan.",
+          isAccessibleForFree: true,
+          publisher: { "@type": "Organization", name: "TipsMega888", url: "https://tipsmega888.com/" }
+        }) }}
       />
 
       <>
@@ -134,11 +127,11 @@ export default function Page() {
         </p>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "0.5rem" }}>
           {[
-            ["🎯 Panduan RTP Live", "/blog/mega888-rtp-live-malaysia-2026", "Cara membaca RTP dan volatiliti game"],
-            ["🔥 Trusted Company", "/trusted", "Verified agents & payout speed"],
-            ["🎮 Semua Game", "/games", "197+ slot dengan RTP & volatiliti"],
+            ["🎯 Panduan RTP", "/blog/mega888-rtp-live-malaysia-2026", "Cara membaca RTP dan volatiliti game"],
+            ["🔥 Trusted Company", "/trusted", "Direktori syarikat dan semakan"],
+            ["🎮 Semua Game", "/games", "Katalog slot dan julat RTP"],
             ["📝 Blog Tips & Strategi", "/blog", "Panduan, download, withdraw & more"],
-            ["🧭 Mega888 Hub", "/mega888", "Login, APK, RTP live, trusted agent"],
+            ["🧭 Mega888 Hub", "/mega888", "Bantuan akaun, aplikasi dan RTP"],
           ].map(([label, href, note]) => (
             <a
               key={href}
@@ -175,12 +168,7 @@ export default function Page() {
             </span>
           </div>
 
-          <SlotMachineButton
-            href="https://masuk10.com/Prospinner"
-            label="JOIN KOMUNITI VIP"
-            sublabel="masuk group, spin lobby, dan akses komuniti terus"
-            pattern={["💎", "7", "💎"]}
-          />
+          <SlotMachineButton />
         </div>
       </div>
 
@@ -215,12 +203,12 @@ export default function Page() {
             <p>
               <strong className="text-white">RTP (Return to Player)</strong> ialah kadar pulangan teori jangka panjang sesuatu game.
               Ia bukan ramalan untuk spin seterusnya. Dashboard ini menyusun bacaan indikatif berasaskan katalog untuk rujukan pengguna,
-              manakala penerangan lebih lengkap tersedia dalam <Link href="/blog/mega888-rtp-live-malaysia-2026" className="text-red-400 hover:underline">panduan RTP Mega888 live</Link>.
+              manakala penerangan lebih lengkap tersedia dalam <Link href="/blog/mega888-rtp-live-malaysia-2026" className="text-red-400 hover:underline">panduan istilah RTP Mega888</Link>.
             </p>
 
             <h3 className="text-lg font-semibold text-white/90 mt-6">Cara Guna RTP Scanner</h3>
             <p>
-              Masukkan ID dalam scanner, bandingkan bacaan yang dipaparkan dan semak volatiliti game sebelum membuat pilihan.
+              Lihat <Link href="/info" className="text-red-400 hover:underline">cara scanner RTP berfungsi</Link> untuk memahami sumber julat bagi setiap permainan.
               Bacaan scanner ialah simulasi rujukan katalog, bukan data langsung operator atau sambungan kepada RNG, dan tidak menjamin kemenangan.
               Baca juga <Link href="/blog/rtp-scanner-mega888-cara-baca-data-live" className="text-red-400 hover:underline">cara membaca data scanner RTP</Link>.
             </p>
@@ -236,7 +224,7 @@ export default function Page() {
             <p>
               Untuk topik selain RTP, gunakan <Link href="/mega888" className="text-red-400 hover:underline"><strong>Mega888 Hub</strong></Link>
               sebagai halaman utama bagi panduan login, download, withdrawal dan keselamatan. Halaman
-              <Link href="/trusted" className="text-red-400 hover:underline"> trusted company</Link> pula menyediakan checklist semakan platform.
+              <Link href="/trusted" className="text-red-400 hover:underline"> Trusted Company Mega888 Malaysia</Link> menerangkan semakan direktori syarikat kasino.
             </p>
           </section>
         </article>

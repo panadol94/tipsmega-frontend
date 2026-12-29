@@ -14,12 +14,24 @@ import IphoneVerificationGuide from "../../mega888/IphoneVerificationGuide";
 import HeatGuide from "../../mega888/HeatGuide";
 import AutofillGuide from "../../mega888/AutofillGuide";
 const components = {ConnectionChecklist, StorageGuide, PermissionsGuide, ResetLinkGuide, InstallWarningGuide, WifiPortalGuide, ScreenshotGuide, IphoneVerificationGuide, HeatGuide, AutofillGuide};
+const searchTitles: Record<string, string> = {
+  "mega888-connection-failed": "Ralat Sambungan Mega888 dan Semakan Rangkaian",
+  "mega888-cache-dan-data": "Mega888 | Bezakan Cache, Data dan Offload",
+  "mega888-semak-permission": "Semak Kebenaran Aplikasi Mega888",
+  "mega888-pautan-reset-login": "Semak Pautan Tetapan Semula Kata Laluan Mega888",
+  "mega888-ralat-pemasangan": "Mega888 | Maksud Ralat Pemasangan Aplikasi",
+  "mega888-wifi-portal-jam": "Ralat Wi-Fi Awam dan Masa Peranti Mega888",
+  "mega888-screenshot-ralat": "Cara Menyediakan Tangkapan Skrin Ralat Mega888",
+  "mega888-iphone-verify-app": "Mega888 iPhone dan Amaran Pengesahan Aplikasi",
+  "mega888-telefon-panas": "Mega888 Lag dan Telefon Panas | Semakan Peranti",
+  "mega888-login-autofill": "Login Mega888 Gagal | Semak Autofill dan Akaun"
+};
 export const dynamicParams = false;
 export function generateStaticParams() { return HUB_GUIDES.map(g => ({slug:g.slug})); }
 export async function generateMetadata({params}: {params: Promise<{slug:string}>}) {
  const {slug}=await params; const guide=HUB_GUIDES.find(g=>g.slug===slug); if(!guide) notFound();
  const url=`https://tipsmega888.com/panduan/${guide.slug}`;
- return {title:guide.title,description:guide.summary,alternates:{canonical:url},robots:{index:true,follow:true},
+ return {title:{absolute:searchTitles[slug] || guide.title},description:guide.summary,alternates:{canonical:url},robots:{index:true,follow:true},
   openGraph:{title:guide.title,description:guide.summary,url,type:"article",images:[{url:guide.image,width:1536,height:1024,alt:guide.alt}]},
   twitter:{card:"summary_large_image",title:guide.title,description:guide.summary,images:[guide.image]}};
 }
@@ -34,6 +46,7 @@ export default async function GuidePage({params}: {params:Promise<{slug:string}>
    <nav aria-label="Breadcrumb"><Link href="/">Utama</Link> / <Link href="/mega888">Mega888 Hub</Link> / Panduan</nav>
    <p>Oleh <Link href="/about">TipsMega888</Link> · Diterbitkan <time dateTime={guide.published}>{guide.published}</time> · Dikemas kini <time dateTime={guide.updated}>{guide.updated}</time></p>
    <Content />
+   <p>Untuk soalan tentang ID dan tempoh menunggu scanner, lihat <Link href="/help">bantuan scanner RTP</Link>.</p>
    <section><h2>Panduan berkaitan</h2><ul>{HUB_GUIDES.filter(g=>g.slug!==slug).map(g=><li key={g.slug}><Link href={`/panduan/${g.slug}`}>{g.title}</Link></li>)}</ul></section>
    <div className={styles.actions}><Link href="/mega888#problem-solver">Problem Solver</Link><Link href="/">Buka Scanner</Link><Link href="/trusted">Trusted Company</Link></div>
   </div>

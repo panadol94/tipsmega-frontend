@@ -3,19 +3,14 @@ import { GAME_PAGES } from "../data/gamePages";
 import SharedPageNav from "../ui/SharedPageNav";
 
 export const metadata = {
-  title: "Senarai Game Mega888 Malaysia 2026 | RTP, Tips & 197+ Slot",
-  description:
-    "Senarai game Mega888 Malaysia 2026 dengan 197+ slot. Semak RTP, kategori, tips asas, dan pilih game terbaik menggunakan rujukan AI Scanner.",
-  keywords: [
-    "game mega888", "senarai game mega888", "slot mega888", "mega888 game list",
-    "mega888 slot terbaik", "mega888 2026",
-  ],
+  title: "Katalog Slot Mega888 dan Julat RTP",
+  description: "Rujuk katalog slot Mega888 mengikut kategori, simbol dan tahap volatiliti. Bandingkan julat simulasi RTP dengan penerangan bagi setiap permainan.",
   alternates: { canonical: "https://tipsmega888.com/games" },
   openGraph: {
-    title: "Semua Game Mega888 2026 | 197+ Slot",
-    description: "Senarai lengkap game Mega888 dengan RTP, tips, dan strategi.",
+    title: "Katalog Slot Mega888 dan Julat RTP",
+    description: "Rujuk katalog slot Mega888 mengikut kategori, simbol dan tahap volatiliti. Bandingkan julat simulasi RTP dengan penerangan bagi setiap permainan.",
     url: "https://tipsmega888.com/games",
-    siteName: "TipsMega AI Scanner",
+    siteName: "TipsMega888",
     locale: "ms_MY",
     type: "website",
   },
@@ -48,7 +43,7 @@ export default function GamesPage() {
             "@context": "https://schema.org",
             "@type": "CollectionPage",
             name: "Semua Game Mega888",
-            description: "Senarai lengkap 197+ game slot Mega888",
+            description: "Katalog permainan Mega888 mengikut kategori.",
             url: "https://tipsmega888.com/games",
             numberOfItems: GAME_PAGES.length,
           }),
@@ -75,7 +70,7 @@ export default function GamesPage() {
             🎮 Semua Game Mega888
           </h1>
           <p style={{ color: "#94a3b8", fontSize: "1.05rem" }}>
-            {GAME_PAGES.length}+ slot dengan RTP, tips & strategi — pilih game terbaik anda
+            {GAME_PAGES.length} permainan dengan julat RTP katalog dan kategori volatiliti
           </p>
         </header>
 
@@ -90,8 +85,8 @@ export default function GamesPage() {
           {[
             {
               href: "/",
-              title: "Semak RTP Live",
-              note: "Gunakan AI Scanner untuk tengok signal RTP semasa.",
+              title: "Simulasi RTP",
+              note: "Lihat bacaan simulasi mengikut julat katalog.",
             },
             {
               href: "/mega888",
@@ -101,7 +96,7 @@ export default function GamesPage() {
             {
               href: "/trusted",
               title: "Trusted Company",
-              note: "Semak company verified sebelum register atau deposit.",
+              note: "Rujuk direktori syarikat dan had semakan.",
             },
             {
               href: "/blog",
@@ -158,7 +153,7 @@ export default function GamesPage() {
                     {game.icon} {game.name}
                   </div>
                   <div style={{ fontSize: "0.8rem", color: "#94a3b8" }}>
-                    RTP: {game.rtpMin}%-{game.rtpMax}% &nbsp;|&nbsp; {game.volatility}
+                    Julat: {game.rtpMin}%-{game.rtpMax}% &nbsp;|&nbsp; {game.volatility}
                   </div>
                 </Link>
               ))}

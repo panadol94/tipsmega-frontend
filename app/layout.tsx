@@ -6,33 +6,15 @@ import BackgroundMusic from "@/components/BackgroundMusic";
 export const metadata: Metadata = {
   metadataBase: new URL("https://tipsmega888.com"),
   title: {
-    default: "TipsMega888 — Tips, Tricks & Live RTP Mega888 Malaysia",
+    default: "Scanner RTP Mega888 dan Direktori Malaysia | TipsMega888",
     template: "%s | TipsMega888"
   },
   description:
-    "Panduan Mega888 Malaysia 2026: tips harian, RTP live, download APK terkini & senarai trusted company. Mula semakan ringkas & main selamat hari ini.",
-  keywords: [
-    "tipsmega888",
-    "tips mega888",
-    "mega888 malaysia",
-    "scanner mega888",
-    "rtp mega888",
-    "mega888 tips",
-    "mega888 scanner ai",
-    "download apk mega888",
-    "mega888 trusted company",
-    "mega888 trusted",
-    "panduan mega888",
-    "mega888 download",
-    "mega888 2026",
-    "mega888 tips hari ini",
-    "trusted agent mega888",
-    "mega888 ai",
-  ],
+    "Simulasi bacaan RTP melalui katalog slot Mega888, panduan semakan dan direktori Trusted Company untuk pengguna Malaysia.",
   openGraph: {
-    title: "TipsMega888 — Tips, Tricks & Live RTP Mega888 Malaysia",
+    title: "Scanner RTP Mega888 dan Direktori Malaysia | TipsMega888",
     description:
-      "Panduan Mega888 Malaysia 2026: tips harian, RTP live, download APK terkini & senarai trusted company. Mula semakan ringkas & main selamat hari ini.",
+      "Simulasi bacaan RTP melalui katalog slot Mega888, panduan semakan dan direktori Trusted Company untuk pengguna Malaysia.",
     url: "https://tipsmega888.com",
     siteName: "Tips Mega888",
     locale: "ms_MY",
@@ -42,15 +24,15 @@ export const metadata: Metadata = {
         url: "https://tipsmega888.com/wins/win-4.jpg",
         width: 1200,
         height: 630,
-        alt: "Tips Mega888 Malaysia - AI RTP Scanner & Komuniti Slot #1",
+        alt: "Scanner RTP Mega888 dan katalog permainan",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TipsMega888 — Tips, Tricks & Live RTP Mega888 Malaysia",
+    title: "Scanner RTP Mega888 dan Direktori Malaysia | TipsMega888",
     description:
-      "Panduan Mega888 Malaysia 2026: tips harian, RTP live, download APK & senarai trusted company. Mula main selamat hari ini.",
+      "Simulasi bacaan RTP melalui katalog slot Mega888, panduan semakan dan direktori Trusted Company untuk pengguna Malaysia.",
     images: ["https://tipsmega888.com/wins/win-4.jpg"],
   },
   alternates: {
@@ -80,11 +62,6 @@ export default function RootLayout({
       "@type": "WebSite",
       name: "TipsMega888",
       url: "https://tipsmega888.com",
-      potentialAction: {
-        "@type": "SearchAction",
-        target: "https://tipsmega888.com/games?q={search_term_string}",
-        "query-input": "required name=search_term_string",
-      },
     },
     {
       "@context": "https://schema.org",
@@ -92,7 +69,7 @@ export default function RootLayout({
       name: "TipsMega888",
       url: "https://tipsmega888.com",
       logo: "https://tipsmega888.com/mega888.webp",
-      description: "Platform komuniti Mega888 Malaysia dengan AI RTP Scanner dan tips slot terkini",
+      description: "Katalog permainan, simulasi RTP dan direktori syarikat untuk pengguna Malaysia.",
       sameAs: [
         "https://www.facebook.com/tipsmega888",
         "https://www.tiktok.com/@tipsmega888"
@@ -102,21 +79,8 @@ export default function RootLayout({
         telephone: "+60108691034",
         contactType: "customer support",
         areaServed: "MY",
-        availableLanguage: "Malaysian"
+        availableLanguage: "ms"
       }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      name: "Tips Mega888 AI RTP Scanner",
-      applicationCategory: "UtilitiesApplication",
-      operatingSystem: "Android, iOS, Web",
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "MYR"
-      },
-      description: "Alat rujukan percuma untuk menyusun bacaan RTP slot Mega888 Malaysia. Bacaan tidak menjamin keputusan permainan."
     }
   ];
 

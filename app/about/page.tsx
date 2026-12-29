@@ -3,23 +3,22 @@ import Link from "next/link";
 import SharedPageNav from "../ui/SharedPageNav";
 
 export const metadata = {
-  title: "About TipsMega888 | Platform AI Scanner Mega888 Malaysia",
-  description:
-    "Ketahui fokus TipsMega888 sebagai platform rujukan Mega888 Malaysia dengan AI Scanner, panduan kandungan, dan halaman trusted agent.",
+  title: "Tentang Scanner RTP dan Direktori Mega888",
+  description: "Kenali fungsi TipsMega888 di Malaysia, cara membaca simulasi RTP berasaskan katalog dan batas maklumat dalam senarai syarikat kasino.",
   alternates: { canonical: "https://tipsmega888.com/about" },
   openGraph: {
-    title: "About TipsMega888 | Platform AI Scanner Mega888 Malaysia",
-    description: "Ketahui fokus TipsMega888 sebagai platform rujukan Mega888 Malaysia dengan AI Scanner, panduan kandungan, dan halaman trusted agent.",
+    title: "Tentang Scanner RTP dan Direktori Mega888 | TipsMega888",
+    description: "Kenali fungsi TipsMega888 di Malaysia, cara membaca simulasi RTP berasaskan katalog dan batas maklumat dalam senarai syarikat kasino.",
     url: "https://tipsmega888.com/about",
-    siteName: "TipsMega AI Scanner",
+    siteName: "TipsMega888",
     locale: "ms_MY",
     type: "website",
-    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "TipsMega888 - About" }],
+    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "Tentang Scanner RTP dan Direktori Mega888 | TipsMega888" }],
   },
   twitter: {
-    card: "summary_large_image",
-    title: "About TipsMega888 | Platform AI Scanner Mega888 Malaysia",
-    description: "Platform rujukan Mega888 Malaysia dengan AI Scanner dan panduan kandungan.",
+    card: "summary_large_image" as const,
+    title: "Tentang Scanner RTP dan Direktori Mega888 | TipsMega888",
+    description: "Kenali fungsi TipsMega888 di Malaysia, cara membaca simulasi RTP berasaskan katalog dan batas maklumat dalam senarai syarikat kasino.",
     images: ["/og-image.webp"],
   },
   robots: {
@@ -41,17 +40,16 @@ export default function AboutPage() {
 
       <h1 style={{ fontSize: "2rem", fontWeight: 800, marginBottom: "0.8rem" }}>About TipsMega888</h1>
       <p style={{ color: "#94a3b8", lineHeight: 1.8 }}>
-        TipsMega888 dibina sebagai platform rujukan untuk pengguna yang mencari panduan Mega888 Malaysia dalam satu tempat.
-        Fokus utama laman ini ialah AI Scanner, kandungan panduan, senarai trusted agent, serta artikel berkaitan login, APK, RTP live,
-        dan topik asas yang sering dicari pengguna.
+        TipsMega888 menghimpunkan scanner RTP slot Mega888, panduan pengguna dan direktori syarikat kasino untuk pembaca di Malaysia.
+        Setiap bahagian menjawab soalan berbeza. Kenali sumber bacaan scanner dan maksud label dalam direktori sebelum menggunakan maklumat ini.
       </p>
 
       <div style={{ display: "grid", gap: "1rem", marginTop: "1.5rem" }}>
         {[
-          ["Apa yang ada di sini", "Laman ini menghimpunkan AI Scanner, halaman hub Mega888, artikel panduan, senarai trusted agent, dan info tambahan untuk membantu pengguna menavigasi topik berkaitan dengan lebih teratur."],
-          ["Fokus kandungan", "Kami susun kandungan mengikut intent carian biasa seperti login, register, download Android/iOS, RTP live, trusted agent, dan withdraw supaya pengguna boleh cari jawapan dengan lebih cepat."],
-          ["Cara guna laman", "Anda boleh mula dari homepage untuk scanner, buka /mega888 untuk hub utama, pergi ke /blog untuk artikel mendalam, atau semak /trusted untuk senarai agent yang dipaparkan di laman."],
-          ["Pendekatan", "Matlamat utama laman adalah untuk memudahkan rujukan kandungan dan pengalaman pengguna. Setiap halaman direka supaya lebih jelas, lebih mudah dicapai, dan lebih senang difahami pada telefon mahupun desktop."],
+          ["Apa yang ada di sini", "Di halaman utama, scanner memaparkan simulasi daripada katalog permainan. Halaman Games menyenaraikan permainan mengikut nama. Gunakan nama yang sama apabila membandingkan maklumat pada kedua-dua halaman. Versi atau tetapan permainan yang berbeza boleh mempunyai angka teori yang berlainan. Sebagai contoh, dua judul yang berkongsi tema laut mungkin menggunakan simbol dan nama yang berlainan. Rujuk tajuk penuh pada halaman permainan untuk membezakan kedua-duanya."],
+          ["Cara membaca angka RTP", "RTP ialah peratus pulangan teori dalam jangka panjang. Angka pada scanner ialah bacaan indikatif berasaskan katalog. Scanner tidak membaca transaksi operator, baki akaun atau keputusan putaran berikutnya. Perubahan angka pada skrin tidak membuktikan bahawa peluang menang telah berubah. Jika dua tangkap layar menunjukkan peratusan yang berlainan, perhatikan label paparan dan sumber angkanya. Perbezaan antara kedua-dua skrin tidak menerangkan untung rugi seseorang."],
+          ["Cara guna laman", "Untuk isu format ID atau tempoh menunggu antara imbasan, buka Help. Untuk memahami perbezaan antara pulangan teori dan keputusan satu sesi, lihat panduan RTP di Blog. Jika masalah melibatkan log masuk, catat mesej ralat tanpa menyertakan kata laluan atau kod pengesahan. Untuk membezakan masalah paparan dengan masalah akaun, catat halaman yang dibuka dan mesej ralat yang tepat. Padamkan ID pengguna sebelum berkongsi gambar skrin untuk tujuan bantuan."],
+          ["Maksud senarai Trusted", "Bahagian Trusted memaparkan nama dan maklumat rujukan syarikat. Label itu tidak mengesahkan lesen, identiti wakil atau pembayaran. Dua akaun yang menggunakan logo yang sama boleh dikendalikan oleh pihak berbeza. Semak nama syarikat dan alamat laman secara berasingan sebelum berkongsi maklumat. Semak nama pada profil, alamat destinasi dan tarikh maklumat yang dipetik. Jika butirannya bercanggah, jangan gunakan skor pada kad sebagai pengganti bukti."],
         ].map(([title, body]) => (
           <section
             key={title}

@@ -4,11 +4,11 @@ import InfoClient from "./InfoClient";
 import SharedPageNav from "../ui/SharedPageNav";
 
 export const metadata = {
-  title: "Panduan Guna RTP Scanner Mega888 | Cara Baca Keputusan",
-  description: "Panduan guna RTP Scanner Mega888 di TipsMega888, termasuk cara baca keputusan, limitasi semakan, dan perkara penting sebelum membuat rujukan.",
+  title: "Cara Baca Scanner RTP Mega888",
+  description: "Fahami sumber julat RTP, cara membaca keputusan simulasi dan sebab ID atau masa semakan tidak boleh meramal hasil permainan.",
   openGraph: {
-    title: "Panduan Guna RTP Scanner Mega888 | Cara Baca Keputusan",
-    description: "Fahami cara guna scanner, cara baca keputusan, dan limitasi ringkas sebelum membuat semakan RTP.",
+    title: "Cara Baca Scanner RTP Mega888",
+    description: "Fahami sumber julat RTP, cara membaca keputusan simulasi dan sebab ID atau masa semakan tidak boleh meramal hasil permainan.",
     url: "https://tipsmega888.com/info",
     siteName: "TipsMega888",
     locale: "ms_MY",
@@ -24,8 +24,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Panduan Guna RTP Scanner Mega888 | Cara Baca Keputusan",
-    description: "Cara guna scanner, baca keputusan RTP, dan fahami limitasi asas di TipsMega888.",
+    title: "Cara Baca Scanner RTP Mega888",
+    description: "Fahami sumber julat RTP, cara membaca keputusan simulasi dan sebab ID atau masa semakan tidak boleh meramal hasil permainan.",
     images: ["/og-image.webp"],
   },
   alternates: {

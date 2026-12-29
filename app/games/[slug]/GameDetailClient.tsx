@@ -2,12 +2,12 @@
 
 import Link from "next/link";
 import SharedPageNav from "../../ui/SharedPageNav";
-import { GAME_PAGES } from "../../data/gamePages";
 
-interface Game {
+export interface Game {
   slug: string;
   name: string;
   icon: string;
+  originalName: string;
   rtpMin: number;
   rtpMax: number;
   volatility: string;
@@ -16,7 +16,7 @@ interface Game {
   features: string[];
   tips: string[];
   faq: { q: string; a: string }[];
-  relatedGames: string[];
+  relatedGames: { slug: string; name: string; icon: string }[];
 }
 
 export default function GameDetailClient({ game }: { game: Game }) {
@@ -82,8 +82,8 @@ export default function GameDetailClient({ game }: { game: Game }) {
                 <div className="flex flex-wrap gap-2">
                   {/* RTP Badge */}
                   <div className="flex items-center gap-1.5 bg-amber-500/15 border border-amber-500/30 text-amber-300 px-3 py-1.5 rounded-full">
-                    <span className="text-[10px] font-black tracking-wider uppercase">RTP</span>
-                    <span className="text-xs font-black">{game.rtpMin}â{game.rtpMax}%</span>
+                    <span className="text-[10px] font-black tracking-wider uppercase">RTP SIMULASI</span>
+                    <span className="text-xs font-black">{game.rtpMin}–{game.rtpMax}%</span>
                   </div>
 
                   {/* Volatility Badge */}
@@ -107,7 +107,7 @@ export default function GameDetailClient({ game }: { game: Game }) {
             <div className="flex items-center gap-2 mb-3">
               <div className="h-1 w-5 bg-red-400 rounded-full shadow-[0_0_8px_rgba(34,211,238,0.5)]" />
               <h2 className="text-sm font-black tracking-wider text-red-300 uppercase">
-                About {game.name}
+                Tentang {game.name}
               </h2>
             </div>
             <p className="text-sm text-white/75 leading-relaxed font-medium">
@@ -120,7 +120,7 @@ export default function GameDetailClient({ game }: { game: Game }) {
             <div className="flex items-center gap-2 mb-4">
               <div className="h-1 w-5 bg-amber-400 rounded-full shadow-[0_0_8px_rgba(251,191,36,0.5)]" />
               <h2 className="text-sm font-black tracking-wider text-amber-400 uppercase">
-                Key Features
+                Ciri dalam katalog
               </h2>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -129,29 +129,29 @@ export default function GameDetailClient({ game }: { game: Game }) {
                   key={i}
                   className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-white/80 hover:bg-white/10 transition-colors"
                 >
-                  â¦ {f}
+                  ✦ {f}
                 </span>
               ))}
             </div>
           </section>
 
-          {/* SEO Detailed Strategy Guide */}
+          {/* Catalogue reading guide */}
           <section className="card p-5 sm:p-6 mb-5 border-teal-500/20">
             <div className="flex items-center gap-2 mb-3">
               <div className="h-1 w-5 bg-teal-400 rounded-full shadow-[0_0_8px_rgba(45,212,191,0.5)]" />
               <h2 className="text-sm font-black tracking-wider text-teal-300 uppercase">
-                Panduan & Semakan Penuh {game.name}
+                Cara membaca data {game.name}
               </h2>
             </div>
             <div className="space-y-4 text-xs text-white/75 leading-relaxed font-medium">
               <p>
-                Permainan slot <strong>{game.name}</strong> kini menjadi tumpuan ramai pemain di Malaysia yang mencari pengalaman kasino dalam talian yang menguntungkan. Dibangunkan khusus dengan kualiti grafik tinggi bertemakan <strong>{game.category}</strong>, slot ini memberikan kelainan dari segi mekanik dan cara ia membayar kemenangan. Disebabkan {game.name} direkodkan mempunyai tahap volatiliti (risiko) yang <strong>{game.volatility.toLowerCase()}</strong>, corak pembayarannya amat bersesuaian untuk strategi putaran yang memfokuskan kepada pengurusan modal (bankroll management) yang optimum sambil bersabar menanti pusingan bonus utama.
+                Cari <strong>{game.name}</strong> dalam kategori <strong>{game.category}</strong>. {game.originalName !== game.name ? <>Nama asal dalam katalog ialah <strong>{game.originalName}</strong>. Kedua-dua ejaan merujuk kepada entri yang sama.</> : <>Nama ini juga digunakan dalam rekod asal katalog. Semak label <strong>{game.features[0]}</strong> untuk membezakan entri yang serupa.</>}
               </p>
               <p>
-                Dari sudut potensi pulangan kepada pemain (RTP), <strong>{game.name}</strong> merekodkan bacaan yang sangat memberangsangkan, iaitu dari paras purata harian terendah <strong>{game.rtpMin}%</strong> sehingga memuncak ke paras tertinggi yang boleh melepasi <strong>{game.rtpMax}%</strong> pada waktu-waktu panas (hot hours). Statistik RTP Mega888 ini bukanlah satu angka statik, sebaliknya ia berfluktuasi mengikut lambakan pemain di server. Oleh itu, kami amat mengesyorkan agar anda sentiasa merujuk kepada TipsMega AI Scanner untuk mengkaji waktu dan graf RTP {game.name} yang sedang hijau sebelum membuat sebarang pusingan bet (taruhan).
+                <strong>RTP</strong> (Return to Player) menerangkan pulangan teori dalam jangka panjang. Dalam katalog ini, <strong>{game.rtpMin}%</strong> dan <strong>{game.rtpMax}%</strong> ialah had bawah dan atas bagi simulasi {game.name}. Angka ini tidak menunjukkan peluang menang dalam satu pusingan.
               </p>
               <p>
-                Tarikah utama dalam rancangan perisian {game.name} pastinya tertumpu kepada algoritma simbol dan features uniknya. Melalui tawaran ciri-ciri bonus gah seperti <strong>{game.features.join(", ")}</strong>, pemain dibukakan ruang untuk mencetuskan reaksi kombo yang melipatgandakan jumlah kemenangan. Bagi memaksimumkan peluang anda di {game.name}, petua emas yang perlu dipatuhi adalah mula bertaruh pada nilai rendah untuk membaca kestabilan papan (board) terlebih dahulu, dan gandakan taruhan hanya selepas {game.volatility.toLowerCase() === 'tinggi' ? 'anda yakin kitaran nasib mesin mula melepaskan simbol liar (wilds) bagi jackpot besar' : 'anda nampak kemenangan-kemenangan kecil yang konsisten (steady returns) menghujani pusingan anda'}.
+                Label volatiliti <strong>{game.volatility.toLowerCase()}</strong> menerangkan tahap variasi hasil dalam kategori katalog. Volatiliti dan RTP menjawab soalan berbeza. Dua permainan boleh mempunyai kadar teori yang sama tetapi variasi hasil yang berlainan.
               </p>
             </div>
           </section>
@@ -161,7 +161,7 @@ export default function GameDetailClient({ game }: { game: Game }) {
             <div className="flex items-center gap-2 mb-4">
               <div className="h-1 w-5 bg-purple-400 rounded-full shadow-[0_0_8px_rgba(192,132,252,0.5)]" />
               <h2 className="text-sm font-black tracking-wider text-purple-400 uppercase">
-                Winning Tips
+                Istilah & semakan versi
               </h2>
             </div>
             <ol className="space-y-3">
@@ -181,7 +181,7 @@ export default function GameDetailClient({ game }: { game: Game }) {
             <div className="flex items-center gap-2 mb-4">
               <div className="h-1 w-5 bg-emerald-400 rounded-full shadow-[0_0_8px_rgba(52,211,153,0.5)]" />
               <h2 className="text-sm font-black tracking-wider text-emerald-400 uppercase">
-                FAQ â {game.name}
+                FAQ — {game.name}
               </h2>
             </div>
             <div className="space-y-4">
@@ -206,9 +206,8 @@ export default function GameDetailClient({ game }: { game: Game }) {
                 </h2>
               </div>
               <div className="flex flex-wrap gap-2">
-                {game.relatedGames.map((relSlug) => {
-                  const rel = GAME_PAGES.find((g) => g.slug === relSlug);
-                  if (!rel) return null;
+                {game.relatedGames.map((rel) => {
+                  const relSlug = rel.slug;
                   return (
                     <Link
                       key={relSlug}
@@ -233,12 +232,12 @@ export default function GameDetailClient({ game }: { game: Game }) {
               boxShadow: "0 8px 32px rgba(0,0,0,0.3)",
             }}
           >
-            <div className="text-2xl mb-2">ð¥</div>
+            <div className="text-2xl mb-2">🔥</div>
             <p className="text-base font-black text-white mb-1">
-              Scan RTP {game.name} Sekarang
+              Simulasi RTP {game.name}
             </p>
             <p className="text-xs text-white/50 mb-5 font-medium">
-              Check live RTP with AI Scanner â free!
+              Bacaan scanner menggunakan julat katalog.
             </p>
             <Link
               href="/"
@@ -248,21 +247,21 @@ export default function GameDetailClient({ game }: { game: Game }) {
                 boxShadow: "0 6px 24px rgba(251,191,36,0.35)",
               }}
             >
-              Buka AI Scanner â
+              Buka AI Scanner →
             </Link>
 
             {/* Bottom nav links */}
             <div className="flex items-center justify-center gap-4 mt-6 text-xs font-medium">
               <Link href="/games" className="text-blue-400 hover:text-blue-300 transition-colors">
-                â Semua Game
+                ← Semua Game
               </Link>
               <span className="text-white/20">|</span>
               <Link href="/blog" className="text-amber-400 hover:text-amber-300 transition-colors">
-                ð Blog Tips
+                📝 Blog Tips
               </Link>
               <span className="text-white/20">|</span>
               <Link href="/" className="text-emerald-400 hover:text-emerald-300 transition-colors">
-                ð  Home
+                🏠 Home
               </Link>
             </div>
           </div>

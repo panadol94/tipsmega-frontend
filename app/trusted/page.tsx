@@ -4,26 +4,16 @@ import Link from "next/link";
 import { Trophy, Shield, CheckCircle, Zap, Target, MessageCircle, Lock, Rocket, Link2, Search } from "lucide-react";
 
 export const metadata = {
-  title: "Mega888 Trusted Company Malaysia 2026 | Senarai & Panduan",
-  description:
-    "Rujuk senarai Mega888 trusted company di TipsMega888, bersama panduan ringkas untuk semak platform, support, deposit, dan perkara penting sebelum memilih.",
-  keywords: [
-    "trusted company mega888",
-    "agent mega888 malaysia",
-    "senarai trusted mega888",
-    "platform mega888 malaysia",
-    "cara pilih agent mega888",
-    "tipsmega888 trusted",
-  ],
+  title: "Trusted Company Mega888 Malaysia",
+  description: "Direktori syarikat kasino Mega888 untuk pengguna Malaysia. Semak sumber, terma dan saluran sokongan. Penyenaraian tidak menjamin bayaran.",
   alternates: {
     canonical: "https://tipsmega888.com/trusted",
   },
   openGraph: {
-    title: "Mega888 Trusted Company Malaysia 2026 | Senarai & Panduan",
-    description:
-      "Senarai Mega888 trusted company di TipsMega888 dengan panduan ringkas untuk semak platform dan memilih dengan lebih yakin.",
+    title: "Trusted Company Mega888 Malaysia",
+    description: "Direktori syarikat kasino Mega888 untuk pengguna Malaysia. Semak sumber, terma dan saluran sokongan. Penyenaraian tidak menjamin bayaran.",
     url: "https://tipsmega888.com/trusted",
-    siteName: "TipsMega AI Scanner",
+    siteName: "TipsMega888",
     locale: "ms_MY",
     type: "website",
     images: [
@@ -31,14 +21,14 @@ export const metadata = {
         url: "https://tipsmega888.com/og-trusted.png",
         width: 1200,
         height: 630,
-        alt: "Agent Mega888 Original Trusted Company 2026",
+        alt: "Direktori Trusted Company Mega888 Malaysia",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mega888 Trusted Company Malaysia 2026 | Senarai & Panduan",
-    description: "Rujuk trusted company Mega888 bersama panduan ringkas sebelum memilih platform.",
+    title: "Trusted Company Mega888 Malaysia",
+    description: "Direktori syarikat kasino Mega888 untuk pengguna Malaysia. Semak sumber, terma dan saluran sokongan. Penyenaraian tidak menjamin bayaran.",
     images: ["https://tipsmega888.com/og-trusted.png"],
   },
   robots: {
@@ -81,41 +71,6 @@ export default function TrustedPage() {
         }}
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: [
-              {
-                "@type": "Question",
-                name: "Bagaimana kenal pasti platform yang patut dipertimbangkan?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Semak kejelasan maklumat platform, cara deposit dan withdrawal, saluran support, serta sama ada arahan yang diberi konsisten. Elakkan platform yang membuat janji terlalu besar atau memberi maklumat yang bercanggah.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "Adakah senarai ini jamin selamat atau jamin menang?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Tidak. Senarai ini disediakan sebagai rujukan untuk membantu pengguna menilai pilihan yang ada. Pengguna masih perlu membuat semakan sendiri dan menggunakan pertimbangan sendiri sebelum berurusan dengan mana-mana platform.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "Berapa lama proses withdrawal biasanya berlaku?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Tempoh withdrawal boleh berbeza mengikut platform dan keadaan semasa. TipsMega888 tidak menjamin tempoh tertentu, jadi pengguna disaran semak maklumat terkini terus dengan platform yang dipilih.",
-                },
-              },
-            ],
-          }),
-        }}
-      />
 
       <script
         type="application/ld+json"
@@ -158,7 +113,7 @@ export default function TrustedPage() {
                     Trusted Company <span className="elite-gradient-shift elite-glow">Mega888 Malaysia 2026</span>
                   </h1>
                   <p className="mt-2 text-xs sm:text-sm text-white/55 max-w-xl leading-relaxed">
-                    Halaman rujukan untuk menilai beberapa platform Mega888 Malaysia dengan lebih tersusun sebelum anda membuat pilihan sendiri.
+                    Direktori syarikat kasino Mega888 untuk pengguna Malaysia. Semak nama dan saluran sokongan setiap entri.
                   </p>
                 </div>
                 <div className="w-12 h-12 rounded-full bg-red-500/10 border border-red-500/20 flex items-center justify-center">
@@ -167,7 +122,7 @@ export default function TrustedPage() {
               </div>
 
               <p className="text-xs text-white/50 leading-relaxed font-medium bg-white/5 border border-white/10 p-3 rounded-xl backdrop-blur-sm">
-                <span className="text-red-400 font-bold">Rujukan pilihan 2026.</span> Halaman ini menghimpunkan platform yang dipaparkan bersama nota ringkas supaya pengguna boleh buat semakan awal dengan lebih teratur.
+                <span className="text-red-400 font-bold">Had semakan.</span> Label Trusted Company dan skor pada kad ialah paparan direktori. Penyenaraian tidak mengesahkan lesen, keselamatan atau jaminan bayaran.
               </p>
 
               <div className="mt-4 grid grid-cols-3 gap-2">
@@ -276,19 +231,19 @@ export default function TrustedPage() {
                 <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
                   <Link href="/mega888" className="rounded-xl border border-white/10 bg-white/5 p-4 text-white no-underline hover:border-emerald-400/40 transition-colors">
                     <div className="font-bold mb-1 text-emerald-300">Mega888 Malaysia Hub</div>
-                    <div className="text-white/60 leading-relaxed">Panduan login, register, download APK, RTP live, dan withdraw dalam satu halaman.</div>
+                    <div className="text-white/60 leading-relaxed">Panduan akaun, simulasi RTP dan rekod transaksi dalam satu halaman.</div>
                   </Link>
                   <Link href="/blog/mega888-deposit-cara-ewallet-malaysia-2026" className="rounded-xl border border-white/10 bg-white/5 p-4 text-white no-underline hover:border-emerald-400/40 transition-colors">
                     <div className="font-bold mb-1 text-emerald-300">Cara Deposit Mega888</div>
-                    <div className="text-white/60 leading-relaxed">E-wallet, DuitNow, Touch 'n Go, Boost — semua cara deposit dengan agent trusted.</div>
+                    <div className="text-white/60 leading-relaxed">Cara menyemak rekod transaksi dan rujukan pembayaran.</div>
                   </Link>
                   <Link href="/blog/kiosk-mega888-trusted" className="rounded-xl border border-white/10 bg-white/5 p-4 text-white no-underline hover:border-emerald-400/40 transition-colors">
                     <div className="font-bold mb-1 text-emerald-300">Kiosk & Agent Trusted</div>
-                    <div className="text-white/60 leading-relaxed">Senarai company Mega888 verified, 100% no scammer, fast withdrawal.</div>
+                    <div className="text-white/60 leading-relaxed">Cara menilai dakwaan pengesahan dan tempoh bayaran.</div>
                   </Link>
                   <Link href="/blog" className="rounded-xl border border-white/10 bg-white/5 p-4 text-white no-underline hover:border-emerald-400/40 transition-colors">
                     <div className="font-bold mb-1 text-emerald-300">Blog Tips & Strategi</div>
-                    <div className="text-white/60 leading-relaxed">Koleksi artikel download, withdraw, trusted agent, dan panduan menang.</div>
+                    <div className="text-white/60 leading-relaxed">Panduan akaun, rekod pembayaran, direktori dan had simulasi RTP.</div>
                   </Link>
                 </div>
               </article>

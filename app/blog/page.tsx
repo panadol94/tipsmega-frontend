@@ -1,22 +1,17 @@
 import Link from "next/link";
-import { BLOG_ARTICLES } from "../data/blogArticles";
+import { BLOG_ARTICLES } from "../data/publishedArticles";
 import { BLOG_NOINDEX_SLUGS, BLOG_REDIRECT_SOURCE_SLUGS } from "../data/blogRedirects";
 import SharedPageNav from "../ui/SharedPageNav";
 
 export const metadata = {
-  title: "Blog Tips Mega888 Malaysia | Panduan, Download & Trusted Info",
-  description:
-    "Blog Tips Mega888 Malaysia 2026 dengan panduan ringkas, artikel download APK, trusted company, RTP scanner, dan topik game-specific untuk pengguna baru dan lama.",
-  keywords: [
-    "blog mega888", "tips mega888", "strategi mega888", "panduan mega888",
-    "download mega888", "mega888 trusted", "rtp scanner mega888", "mega888 2026",
-  ],
+  title: "Blog Mega888 Malaysia dan Panduan RTP",
+  description: "Baca panduan bahasa Melayu tentang simulasi RTP, istilah slot, akaun demo dan cara menilai maklumat dalam direktori syarikat Mega888.",
   alternates: { canonical: "https://tipsmega888.com/blog" },
   openGraph: {
-    title: "Blog Tips Mega888 Malaysia | Panduan, Download & Trusted Info",
-    description: "Koleksi tips, panduan, artikel download, trusted info, dan rujukan Mega888 terkini.",
+    title: "Blog Mega888 Malaysia dan Panduan RTP",
+    description: "Baca panduan bahasa Melayu tentang simulasi RTP, istilah slot, akaun demo dan cara menilai maklumat dalam direktori syarikat Mega888.",
     url: "https://tipsmega888.com/blog",
-    siteName: "TipsMega AI Scanner",
+    siteName: "TipsMega888",
     locale: "ms_MY",
     type: "website",
     images: [
@@ -30,8 +25,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blog Tips Mega888 Malaysia | Panduan, Download & Trusted Info",
-    description: "Koleksi tips, panduan, artikel download, trusted info, dan rujukan Mega888 terkini.",
+    title: "Blog Mega888 Malaysia dan Panduan RTP",
+    description: "Baca panduan bahasa Melayu tentang simulasi RTP, istilah slot, akaun demo dan cara menilai maklumat dalam direktori syarikat Mega888.",
     images: ["https://tipsmega888.com/og-image.webp"],
   },
   robots: {
@@ -145,12 +140,12 @@ export default function BlogPage() {
             {
               href: "/",
               title: "RTP Scanner Malaysia",
-              note: "Semak RTP live sebelum pilih game.",
+              note: "Fahami had simulasi bacaan RTP.",
             },
             {
               href: "/trusted",
               title: "Trusted Company Mega888",
-              note: "Semak company verified dan elak scammer.",
+              note: "Nilai maklumat dalam direktori syarikat.",
             },
             {
               href: "/games",
@@ -180,7 +175,7 @@ export default function BlogPage() {
             {
               href: "/blog/rtp-scanner-mega888-cara-baca-data-live",
               title: "RTP Scanner Mega888",
-              note: "Cara baca data live sebelum pilih game.",
+              note: "Cara membaca simulasi katalog RTP.",
             },
             {
               href: "/blog/mega888-malaysia-global-rank-growth-plan",
@@ -223,7 +218,7 @@ export default function BlogPage() {
               ⚡ Check RTP sebelum spin!
             </p>
             <p style={{ margin: "4px 0 0", color: "#64748b", fontSize: "0.83rem" }}>
-              AI Scanner analisa RTP live Mega888 — percuma
+              Scanner RTP Mega888 menggunakan julat katalog.
             </p>
           </div>
           <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>

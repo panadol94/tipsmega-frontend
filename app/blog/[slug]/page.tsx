@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BLOG_ARTICLES, getArticleBySlug, type BlogArticle } from "../../data/blogArticles";
+import { BLOG_ARTICLES, getArticleBySlug, type BlogArticle } from "../../data/publishedArticles";
 import { BLOG_NOINDEX_SLUGS, BLOG_REDIRECTS, BLOG_REDIRECT_SOURCE_SLUGS } from "../../data/blogRedirects";
 import { notFound, permanentRedirect } from "next/navigation";
 import BlogEngagement from "./BlogEngagement";
@@ -28,13 +28,19 @@ function normalizeArticleHeadings(input: string) {
 
 function getHeroImageFromContent(content: string, fallbackSlug: string) {
   const m = content.match(/<img[^>]+src=["']([^"']+)["']/i);
-  const raw = m?.[1] || `/blog/images/${fallbackSlug}.webp`;
+  const imageFallbacks: Record<string, string> = {
+    'rtp-game-mega888-tertinggi': '/blog/images/rtp-table-mega888.webp',
+    'rtp-scanner-mega888-cara-baca-data-live': '/blog/images/mega888-scanner-ai.webp',
+    'mega888-trusted-agent-checklist-malaysia-2026': '/blog/images/mega888-trusted-agent-malaysia-2026.webp',
+    'download-mega888-apk-selamat-malaysia-2026': '/blog/images/download-mega888-apk.webp',
+  };
+  const raw = m?.[1] || imageFallbacks[fallbackSlug] || `/blog/images/${fallbackSlug}.webp`;
   return raw.startsWith("http") ? raw : `https://tipsmega888.com${raw}`;
 }
 
 /** Resolve the best hero image: featuredImage field > first content img > slug fallback */
 function resolveHeroImage(article: BlogArticle) {
-  if (article.featuredImage) return article.featuredImage;
+  if (article.featuredImage) return new URL(article.featuredImage, "https://tipsmega888.com/").href;
   return getHeroImageFromContent(article.content, article.slug);
 }
 
@@ -72,9 +78,12 @@ function autoLinkArticleContent(content: string, rules: InternalLinkRule[], maxL
   const parts = content.split(/(<[^>]+>)/g);
   const usedSlugs = new Set<string>();
   let total = 0;
+  let inLink = false;
   for (let i = 0; i < parts.length; i++) {
     const chunk = parts[i];
-    if (!chunk || chunk.startsWith("<") || total >= maxLinks) continue;
+    if (/^<a(?:\s|>)/i.test(chunk)) inLink = true;
+    if (/^<\/a>/i.test(chunk)) inLink = false;
+    if (!chunk || inLink || chunk.startsWith("<") || total >= maxLinks) continue;
     let updated = chunk;
     for (const rule of rules) {
       if (total >= maxLinks) break;
@@ -87,6 +96,7 @@ function autoLinkArticleContent(content: string, rules: InternalLinkRule[], maxL
       );
       usedSlugs.add(rule.slug);
       total += 1;
+      break;
     }
     parts[i] = updated;
   }
@@ -107,12 +117,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const imageUrl = resolveHeroImage(article);
   const shouldIndex = !BLOG_REDIRECT_SOURCE_SLUGS.has(slug) && !BLOG_NOINDEX_SLUGS.has(slug);
   return {
-    title: article.title,
+    title: { absolute: article.searchTitle || article.title },
     description: article.description,
-    keywords: article.keywords,
     alternates: { canonical: canonicalUrl },
     openGraph: {
-      title: article.title,
+      title: article.searchTitle || article.title,
       description: article.description,
       url: canonicalUrl,
       siteName: "TipsMega888",
@@ -122,7 +131,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     twitter: {
       card: "summary_large_image",
-      title: article.title,
+      title: article.searchTitle || article.title,
       description: article.description,
       images: [imageUrl],
     },
@@ -154,10 +163,11 @@ function getRelatedArticles(article: BlogArticle, fallbackCount = 4): string[] {
   // Return explicit relatedArticles if available
   if (article.relatedArticles.length > 0) return article.relatedArticles;
   // Fallback: pick articles from same category, otherwise any popular ones, excluding self
-  const sameCategory = BLOG_ARTICLES.filter(a => a.slug !== article.slug && a.category === article.category).slice(0, fallbackCount);
+  const primary = BLOG_ARTICLES.filter(a => !BLOG_REDIRECT_SOURCE_SLUGS.has(a.slug) && !BLOG_NOINDEX_SLUGS.has(a.slug));
+  const sameCategory = primary.filter(a => a.slug !== article.slug && a.category === article.category).slice(0, fallbackCount);
   if (sameCategory.length >= fallbackCount) return sameCategory.map(a => a.slug);
   // If not enough same-category, add some popular others
-  const popularFallback = BLOG_ARTICLES.filter(a => a.slug !== article.slug && a.category !== article.category).slice(0, fallbackCount - sameCategory.length);
+  const popularFallback = primary.filter(a => a.slug !== article.slug && a.category !== article.category).slice(0, fallbackCount - sameCategory.length);
   return [...sameCategory, ...popularFallback].map(a => a.slug);
 }
 
@@ -226,7 +236,7 @@ async function BlogArticleContent({ slug, article, redirectTarget, heroImage }: 
             wordCount,
             articleSection: article.category,
             inLanguage: "ms-MY",
-            author: { "@type": "Person", name: "TipsMega AI Team", url: "https://tipsmega888.com/about" },
+            author: { "@type": "Organization", name: "TipsMega888", url: "https://tipsmega888.com/about" },
             publisher: {
               "@type": "Organization",
               name: "TipsMega888",
@@ -400,7 +410,7 @@ async function BlogArticleContent({ slug, article, redirectTarget, heroImage }: 
               🎯 Check RTP game sebelum spin!
             </p>
             <p style={{ margin: "4px 0 0", color: "#64748b", fontSize: "0.83rem" }}>
-              AI Scanner analisa RTP live — pilih game terbaik hari ini
+              Semak simulasi RTP berdasarkan julat katalog
             </p>
           </div>
           <Link
@@ -417,7 +427,7 @@ async function BlogArticleContent({ slug, article, redirectTarget, heroImage }: 
               whiteSpace: "nowrap",
             }}
           >
-            Buka AI Scanner →
+            Buka Scanner RTP →
           </Link>
         </div>
 
@@ -513,8 +523,8 @@ async function BlogArticleContent({ slug, article, redirectTarget, heroImage }: 
               { href: "/mega888", label: "🎰 Mega888 Hub", desc: "Semua tentang Mega888" },
               { href: "/blog", label: "📖 Blog", desc: "Tips & strategi" },
               { href: "/games", label: "🎮 Games", desc: "200+ game tersedia" },
-              { href: "/trusted", label: "🛡️ Trusted", desc: "Platform verified" },
-              { href: "/", label: "🎯 AI Scanner", desc: "Scan RTP live" },
+              { href: "/trusted", label: "🛡️ Trusted", desc: "Direktori syarikat" },
+              { href: "/", label: "🎯 Scanner RTP", desc: "Simulasi RTP" },
             ].map((hub) => (
               <a
                 key={hub.href}
@@ -620,10 +630,10 @@ async function BlogArticleContent({ slug, article, redirectTarget, heroImage }: 
           textAlign: "center",
         }}>
           <p style={{ fontWeight: 900, fontSize: "1.1rem", marginBottom: 6, color: "#f1f5f9" }}>
-            🔥 Cuba AI Scanner — Percuma!
+            🔥 Lihat Scanner RTP
           </p>
           <p style={{ color: "#64748b", fontSize: "0.88rem", marginBottom: 14 }}>
-            Scan RTP live & pilih game terbaik hari ini
+            Semak julat RTP dalam katalog permainan
           </p>
           <Link
             href="/"
@@ -638,7 +648,7 @@ async function BlogArticleContent({ slug, article, redirectTarget, heroImage }: 
               boxShadow: "0 4px 18px rgba(16,185,129,0.35)",
             }}
           >
-            Buka AI Scanner →
+            Buka Scanner RTP →
           </Link>
         </div>
 

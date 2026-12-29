@@ -1,6 +1,7 @@
 "use client";
 
 
+import Link from "next/link";
 import FAQSection from "../ui/FAQSection";
 
 export default function InfoClient() {
@@ -16,7 +17,7 @@ export default function InfoClient() {
                 <span className="text-[10px] font-black tracking-[0.2em] text-red-400 uppercase">Panduan Scanner</span>
               </div>
               <h1 className="h1 italic leading-tight text-white">
-                Cara Guna <span className="text-premium">AI Scanner</span>
+                Cara Guna <span className="text-premium">Scanner RTP</span>
               </h1>
               <p className="mt-4 text-sm leading-relaxed text-white/60 font-medium max-w-xl">
                 Halaman ini menerangkan secara ringkas apa yang scanner buat, cara baca keputusan RTP, dan perkara penting yang perlu difahami sebelum anda guna semakan di TipsMega888.
@@ -29,7 +30,7 @@ export default function InfoClient() {
               <h2 className="text-xs font-black text-white/90 mb-3 tracking-widest uppercase italic">Apa fungsi scanner ini?</h2>
               <div className="text-[13px] leading-relaxed text-white/60 space-y-3">
                 <p>
-                  AI Scanner di TipsMega888 ialah alat simulasi dan rujukan untuk membantu pengguna membandingkan julat RTP yang dikonfigurasikan bagi setiap game dengan lebih teratur.
+                  Scanner RTP di TipsMega888 ialah alat simulasi dan rujukan untuk membantu pengguna membandingkan julat RTP yang dikonfigurasikan bagi setiap game dengan lebih teratur.
                 </p>
                 <p>
                   Ia tidak mempunyai akses kepada RNG, pelayan atau rekod pusingan operator Mega888. Ia bukan alat untuk menggodam sistem dan bukan ramalan atau jaminan untuk menang.
@@ -46,11 +47,11 @@ export default function InfoClient() {
                 </div>
                 <div>
                   <h3 className="text-xs font-bold text-white mb-1 uppercase">2. Jalankan scan</h3>
-                  <p>Tekan butang scan dan tunggu sistem memproses bacaan semasa.</p>
+                  <p>Tekan butang scan dan tunggu sistem memproses simulasi katalog.</p>
                 </div>
                 <div>
                   <h3 className="text-xs font-bold text-white mb-1 uppercase">3. Baca keputusan</h3>
-                  <p>Lihat bacaan indikatif yang dipaparkan dan fahami metodologi serta batasnya; ia bukan jaminan keputusan pusingan seterusnya.</p>
+                  <p>Lihat bacaan indikatif yang dipaparkan. Untuk semakan ID dan tempoh menunggu, rujuk <Link href="/help">bantuan scanner</Link>.</p>
                 </div>
               </div>
             </div>
@@ -89,7 +90,7 @@ export default function InfoClient() {
                   Scanner ini tidak meminta kata laluan anda. Jika ada pihak meminta maklumat login penuh, anggap itu sebagai amaran dan jangan teruskan.
                 </p>
                 <p>
-                  TipsMega888 menyediakan scanner sebagai alat rujukan kandungan dan bacaan semasa. Penggunaan akhir, pemilihan platform, dan keputusan bermain tetap di bawah pertimbangan pengguna sendiri.
+                  TipsMega888 menyediakan scanner sebagai alat rujukan kandungan dan simulasi katalog. Penggunaan akhir, pemilihan platform, dan keputusan bermain tetap di bawah pertimbangan pengguna sendiri.
                 </p>
               </div>
             </div>

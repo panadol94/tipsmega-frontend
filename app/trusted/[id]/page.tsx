@@ -31,7 +31,8 @@ export async function generateStaticParams() {
 
 // Generate metadata untuk SEO
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
-  const { id } = await params;
+  const { id: routeId } = await params;
+  const id = routeId.replace(/%20/gi, " ");
   
   try {
     const res = await fetch(`${API_BASE}/api/companies`, { next: { revalidate: 3600 } });
@@ -44,33 +45,20 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
       };
     }
     
-    const cleanName = company.name.replace(/[^a-zA-Z0-9]/g, "");
+
     
     return {
-      title: `${company.name} Mega888 | Trusted Company Malaysia 2026 | TipsMega888`,
-      description: `${company.name} adalah platform Mega888 trusted Malaysia. ${company.caption || "Daftar dan claim bonus"}. Review, rating, dan link rasmi ${company.name}. TipsMega888 senaraikan company Mega888 berlesen sahaja.`,
-      keywords: [
-        `${company.name.toLowerCase()} mega888`,
-        `${company.name.toLowerCase()} trusted`,
-        `daftar ${company.name.toLowerCase()}`,
-        `${company.name.toLowerCase()} login`,
-        `${company.name.toLowerCase()} download`,
-        "mega888 trusted company",
-        "company mega888 malaysia",
-        "platform mega888 berlesen",
-        "tipsmega888 trusted",
-        `${cleanName.toLowerCase()} slot`,
-        `${cleanName.toLowerCase()} casino`,
-      ],
+      title: { absolute: `${company.name} | Direktori Mega888 Malaysia` },
+      description: `Maklumat ${company.name} dalam direktori Trusted Company Mega888 Malaysia. Semak sumber setiap dakwaan. Entri ini tidak mengesahkan lesen atau menjamin bayaran.`,
       openGraph: {
-        title: `${company.name} Mega888 | Trusted Company Malaysia 2026`,
-        description: `${company.name} platform Mega888 trusted. ${company.caption || "Daftar dan main sekarang"}.`,
-        url: `https://tipsmega888.com/trusted/${id}`,
+        title: `${company.name} | Direktori Mega888 Malaysia`,
+        description: `Profil ${company.name} dalam direktori syarikat, termasuk had maklumat dan semakan yang boleh dibuat.`,
+        url: `https://tipsmega888.com/trusted/${encodeURIComponent(id)}`,
         siteName: "TipsMega888",
         type: "website",
       },
       alternates: {
-        canonical: `https://tipsmega888.com/trusted/${id}`,
+        canonical: `https://tipsmega888.com/trusted/${encodeURIComponent(id)}`,
       },
     };
   } catch {
@@ -92,7 +80,8 @@ async function getCompany(id: string): Promise<Company | null> {
 }
 
 export default async function CompanyPage({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
+  const { id: routeId } = await params;
+  const id = routeId.replace(/%20/gi, " ");
   const company = await getCompany(id);
   
   if (!company || company.status?.toUpperCase() === "HIDDEN") {
@@ -105,22 +94,12 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
   // Schema data
   const schemaData = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    name: `${company.name} Mega888`,
-    url: company.link || `https://tipsmega888.com/trusted/${id}`,
-    logo: company.storageUrl ? `${API_BASE}${company.storageUrl}` : "https://tipsmega888.com/mega888.webp",
-    description: `${company.name} adalah platform Mega888 trusted Malaysia yang disenaraikan di TipsMega888.`,
-    sameAs: company.link ? [company.link] : [],
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.8",
-      reviewCount: "1000",
-      bestRating: "5",
-    },
-    address: {
-      "@type": "PostalAddress",
-      addressCountry: "MY",
-    },
+    "@type": "WebPage",
+    name: `${company.name} | Direktori Mega888 Malaysia`,
+    url: `https://tipsmega888.com/trusted/${encodeURIComponent(id)}`,
+    inLanguage: "ms-MY",
+    about: { "@type": "Organization", name: company.name },
+    isPartOf: { "@type": "CollectionPage", url: "https://tipsmega888.com/trusted" },
   };
   
   const breadcrumbSchema = {
@@ -129,15 +108,15 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://tipsmega888.com" },
       { "@type": "ListItem", position: 2, name: "Trusted", item: "https://tipsmega888.com/trusted" },
-      { "@type": "ListItem", position: 3, name: company.name, item: `https://tipsmega888.com/trusted/${id}` },
+      { "@type": "ListItem", position: 3, name: company.name, item: `https://tipsmega888.com/trusted/${encodeURIComponent(id)}` },
     ],
   };
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#0a0f1a] to-[#0d1320] text-white">
       {/* Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c") }} />
       
       {/* Header */}
       <header className="px-4 py-4 border-b border-white/10">
@@ -163,7 +142,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
       {/* Main Content */}
       <main className="px-4 py-6 max-w-4xl mx-auto">
         <h1 className="text-2xl font-bold mb-2">{company.name} Mega888 Malaysia 2026</h1>
-        <p className="text-white/60 text-sm mb-6">Platform Mega888 Trusted | TipsMega888 Verified</p>
+        <p className="text-white/60 text-sm mb-6">Direktori Trusted Company | Rujukan TipsMega888</p>
         
         {/* Company Card */}
         <div className="bg-white/5 border border-white/10 rounded-2xl p-6 mb-6">
@@ -198,7 +177,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
             {/* Info */}
             <div className="flex-1">
               <div className="flex items-center gap-2 mb-3">
-                <span className="px-2 py-1 bg-emerald-500/20 text-emerald-400 text-xs rounded-full">✓ Verified</span>
+                <span className="px-2 py-1 bg-emerald-500/20 text-emerald-400 text-xs rounded-full">✓ Tersenarai</span>
                 {company.caption && (
                   <span className="px-2 py-1 bg-red-500/20 text-red-400 text-xs rounded-full">{company.caption}</span>
                 )}
@@ -210,7 +189,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
                 {[...Array(5)].map((_, i) => (
                   <span key={i} className="text-yellow-400 text-sm">★</span>
                 ))}
-                <span className="text-white/60 text-sm ml-2">(4.9/5.0)</span>
+                <span className="text-white/60 text-sm ml-2">(Ilustrasi)</span>
               </div>
               
               {/* CTA Buttons */}
@@ -219,7 +198,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
                   <a
                     href={company.link}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer nofollow"
                     className="px-6 py-3 bg-gradient-to-r from-red-600 to-red-500 rounded-xl text-white font-bold text-center hover:from-red-500 hover:to-red-400 transition-all"
                   >
                     🎮 PLAY NOW
@@ -228,7 +207,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
                   <a
                     href={waHref}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer nofollow"
                     className="px-6 py-3 bg-gradient-to-r from-green-600 to-green-500 rounded-xl text-white font-bold text-center hover:from-green-500 hover:to-green-400 transition-all"
                   >
                     📱 GET LINK
@@ -238,7 +217,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
                 <a
                   href={waHref}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   className="px-6 py-3 border border-white/20 rounded-xl text-white font-bold text-center hover:bg-white/5 transition-all"
                 >
                   💬 WhatsApp Support
@@ -252,36 +231,29 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
         <article className="prose prose-sm prose-invert max-w-none">
           <h2>Tentang {company.name} Mega888 Malaysia</h2>
           <p>
-            <strong>{company.name}</strong> adalah salah satu <strong>platform Mega888 trusted</strong> yang 
-            disenaraikan di TipsMega888. Sebagai <strong>company Mega888 berlesen</strong>, {company.name} 
-            menawarkan pengalaman permainan slot yang selamat dengan <strong>withdrawal cepat</strong> dan 
-            <strong>customer support 24/7</strong>.
-          </p>
-          
-          <h3>Mengapa Pilih {company.name}?</h3>
-          <ul>
-            <li>✅ Platform Mega888 trusted dan berlesen</li>
-            <li>✅ Withdrawal cepat dalam masa 5-15 minit</li>
-            <li>✅ Bonus {company.caption || "menarik"} untuk ahli baru</li>
-            <li>✅ Support WhatsApp 24/7</li>
-            <li>✅ Kompatibel dengan Android dan iOS</li>
-          </ul>
-          
-          <h3>Cara Daftar {company.name}</h3>
-          <p>
-            Untuk <strong>daftar {company.name}</strong>, klik butang "PLAY NOW" atau "GET LINK" di atas. 
-            Anda juga boleh hubungi admin kami melalui WhatsApp untuk bantuan pendaftaran. Minimum deposit 
-            serendah RM10-20 melalui bank transfer atau e-wallet.
-          </p>
-          
-          <h3>{company.name} Login dan Download</h3>
-          <p>
-            <strong>{company.name} login</strong> boleh dibuat melalui aplikasi Mega888 original. 
-            Muat turun <strong>{company.name} download</strong> APK versi terkini untuk pengalaman 
-            terbaik. Elakkan menggunakan APK hack atau mod yang boleh membahayakan akaun anda.
-          </p>
-          
-          <p className="text-white/60 text-sm mt-6">
+            <strong>{company.name}</strong> muncul dalam <strong>direktori Mega888</strong> untuk rujukan.
+          Nama dan kapsyen mengenal pasti entri. Label <strong>Trusted Company</strong> dan simbol bintang
+          tidak membuktikan <strong>status lesen</strong> atau <strong>penilaian pelanggan</strong>.
+        </p>
+        <h3>Semakan maklumat {company.name}</h3>
+        <ul>
+          <li>Semak nama penuh pihak yang menerbitkan maklumat.</li>
+          <li>Bezakan nama paparan dengan identiti pengendali.</li>
+          <li>Periksa tarikh dan sumber dakwaan yang dipaparkan.</li>
+          <li>Semak terma bertulis jika kapsyen menyebut tawaran.</li>
+          <li>Catat percanggahan antara kapsyen dan terma.</li>
+        </ul>
+        <h3>Pautan {company.name}</h3>
+        <p>
+          Pautan pada kad <strong>{company.name}</strong> boleh membawa anda ke laman pihak lain.
+          Periksa alamat tujuan. Hentikan proses jika nama atau domain berbeza daripada sumber yang anda kenali.
+        </p>
+        <h3>Had maklumat {company.name}</h3>
+        <p>
+          <strong>TipsMega888</strong> tidak dapat mengesahkan keputusan permainan atau tempoh bayaran
+          berdasarkan senarai ini. Jangan dedahkan <strong>kata laluan atau kod pengesahan</strong> dalam mesej sokongan.
+        </p>
+        <p className="text-white/60 text-sm mt-6">
             <strong>Disclaimer:</strong> {company.name} disenaraikan di TipsMega888 sebagai rujukan sahaja. 
             Pastikan anda berumur 18+ dan berjudi dengan penuh tanggungjawab. TipsMega888 bukan ejen 
             judi dan tidak bertanggungjawab ke atas sebarang kerugian.

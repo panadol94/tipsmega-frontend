@@ -563,7 +563,7 @@ export default function HomeClient() {
                                 </div>
                                 <div>
                                     <h1 className="text-3xl font-black leading-tight text-white sm:text-5xl">
-                                        Scanner Mega888 Malaysia 2026
+                                        Scanner RTP Mega888 Malaysia
                                     </h1>
                                     <p className="mt-3 max-w-xl text-sm leading-6 text-white/68 sm:text-base">
                                         Semak bacaan indikatif berasaskan katalog. Ini simulasi rujukan, bukan RTP langsung operator atau ramalan kemenangan.
@@ -597,7 +597,7 @@ export default function HomeClient() {
                             <div className="tm-premium-visual relative z-10">
                                 <img
                                     src="/home/scanner-social-proof-top.jpg"
-                                    alt="AI RTP Scanner Teknologi Pintar Percuma"
+                                    alt="Scanner RTP Mega888 dengan bacaan simulasi"
                                     className="w-full rounded-[26px] border border-white/10 object-cover shadow-[0_22px_70px_rgba(0,0,0,0.38)]"
                                 />
                                 <div className="tm-premium-scanline" />
@@ -625,7 +625,7 @@ export default function HomeClient() {
                         <div className="mt-4 flex flex-wrap items-center gap-2">
                             <span className="inline-flex items-center gap-2 rounded-full border border-amber-300/35 bg-amber-300/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-amber-200">
                                 <span className="h-1.5 w-1.5 rounded-full bg-amber-200 animate-pulse" />
-                                Premium AI
+                                Simulasi RTP
                             </span>
                             <span className={`inline-flex items-center rounded-full border px-3 py-1 text-[10px] font-bold uppercase tracking-[0.15em] ${busy ? "border-cyan-400/30 bg-cyan-400/10 text-cyan-300" : isValidMegaId ? "border-emerald-400/30 bg-emerald-400/10 text-emerald-300" : "border-white/10 bg-white/5 text-white/40"}`}>
                                 {busy ? "Scanning..." : isValidMegaId ? "Ready" : "Awaiting ID"}
@@ -640,7 +640,7 @@ export default function HomeClient() {
                                 <div className="mb-3 space-y-1">
                                     <h2 className="text-xl font-black text-white">Scan Mega888 ID anda</h2>
                                     <p className="text-sm text-white/60">
-                                        Masukkan ID untuk semakan signal RTP semasa dengan paparan dashboard yang lebih premium.
+                                        Masukkan ID untuk melihat simulasi RTP bagi permainan dalam katalog.
                                     </p>
                                 </div>
 
@@ -666,7 +666,7 @@ export default function HomeClient() {
 
                                 <div className="scanner-terminal-shell mb-3 rounded-2xl border border-white/10 bg-white/5 px-3 py-2">
                                     <div className="scanner-terminal-line" />
-                                    <span className="font-mono text-xs text-amber-200/80">[AI] PREMIUM SIGNAL READY • ENTER ID TO BEGIN SCAN...</span>
+                                    <span className="font-mono text-xs text-amber-200/80">[RTP] KATALOG SEDIA • MASUKKAN ID UNTUK SEMAKAN...</span>
                                 </div>
 
                                 <button
@@ -681,7 +681,7 @@ export default function HomeClient() {
                                 </button>
 
                                 <div className="mt-3 text-center text-xs text-white/40">
-                                    {busy ? "AI analysis in progress..." : isValidMegaId ? "Ready to scan" : "Enter your Mega888 ID above"}
+                                    {busy ? "Simulasi sedang diproses..." : isValidMegaId ? "Ready to scan" : "Enter your Mega888 ID above"}
                                 </div>
                             </div>
 
@@ -689,8 +689,8 @@ export default function HomeClient() {
                                 <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/40">Flow Pantas</div>
                                 <div className="mt-2 space-y-2">
                                     {[
-                                        '1. Scan dulu untuk tengok signal semasa',
-                                        '2. Bandingkan trusted company yang verified',
+                                        '1. Lihat simulasi julat RTP',
+                                        '2. Semak direktori Trusted Company',
                                         '3. Join komuniti untuk alert dan update',
                                     ].map((step) => (
                                         <div key={step} className="rounded-xl border border-white/8 bg-black/20 px-3 py-2 text-xs text-white/70">
@@ -712,7 +712,7 @@ export default function HomeClient() {
                     <section className="tm-hero grid gap-3 md:grid-cols-3">
                         {[
                             { title: 'HOT RTP', value: '96.8%', note: 'Signal tinggi untuk sesi aktif', tone: 'from-emerald-400/18 to-cyan-400/8' },
-                            { title: 'SAFE ROUTE', value: 'Verified', note: 'Terus ke trusted company', tone: 'from-amber-300/18 to-orange-400/8' },
+                            { title: 'DIREKTORI', value: 'Syarikat', note: 'Terus ke trusted company', tone: 'from-amber-300/18 to-orange-400/8' },
                             { title: 'LIVE ALERT', value: 'Telegram', note: 'Update komuniti dan bantuan', tone: 'from-purple-400/18 to-pink-400/8' },
                         ].map((item) => (
                             <div key={item.title} className={`tm-premium-mini-card bg-gradient-to-br ${item.tone}`}>
@@ -738,7 +738,7 @@ export default function HomeClient() {
                                 </div>
                                 <div className="min-w-0 flex-1">
                                     <div className="text-sm font-black text-white">Trusted Company</div>
-                                    <div className="mt-1 text-xs text-white/60">Semak company verified, payout speed, dan rujukan paling selamat.</div>
+                                    <div className="mt-1 text-xs text-white/60">Semak syarikat kasino, terma dan saluran sokongan.</div>
                                 </div>
                                 <div className="text-xs font-bold uppercase tracking-[0.18em] text-red-200">Open</div>
                             </Link>
@@ -782,7 +782,7 @@ export default function HomeClient() {
                         </div>
                     </div>
 
-                    {/* ── Community Wins Marquee ── */}
+                    {/* ── Paparan contoh Marquee ── */}
                     <section
                         aria-label="Community wins"
                         className="card p-4 border-amber-500/30 bg-gradient-to-br from-amber-950/40 via-slate-950/80 to-slate-950/90 overflow-hidden"
@@ -796,16 +796,16 @@ export default function HomeClient() {
                                 </div>
                                 <div>
                                     <h2 className="text-sm font-black text-white tracking-wide">
-                                        🎯 TIPSMEGA888 | RTP MEGA888 LIVE
+                                        🎯 TIPSMEGA888 | GALERI KOMUNITI
                                     </h2>
                                     <p className="text-[10px] text-amber-400/70 font-medium tracking-wider uppercase">
-                                        Community Wins
+                                        Paparan contoh
                                     </p>
                                 </div>
                             </div>
                             <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20">
                                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                                <span className="text-[10px] font-bold text-emerald-400 tracking-wider">LIVE</span>
+                                <span className="text-[10px] font-bold text-emerald-400 tracking-wider">GALERI</span>
                             </div>
                         </div>
 
@@ -859,7 +859,7 @@ export default function HomeClient() {
                                                 <span className="text-[9px] text-white/50">{win.player}</span>
                                                 <span className="text-[9px] text-emerald-400 flex items-center gap-0.5">
                                                     <span className="w-1 h-1 rounded-full bg-emerald-400" />
-                                                    Verified
+                                                    Contoh
                                                 </span>
                                             </div>
                                         </div>
@@ -900,7 +900,7 @@ export default function HomeClient() {
                                                 <span className="text-[9px] text-white/50">{win.player}</span>
                                                 <span className="text-[9px] text-emerald-400 flex items-center gap-0.5">
                                                     <span className="w-1 h-1 rounded-full bg-emerald-400" />
-                                                    Verified
+                                                    Contoh
                                                 </span>
                                             </div>
                                         </div>
