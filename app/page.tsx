@@ -5,11 +5,11 @@ import SharedPageNav from "./ui/SharedPageNav";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Scanner RTP Slot Mega888 Malaysia | Simulasi Katalog",
-  description: "Semak simulasi RTP slot Mega888 berdasarkan julat katalog. Baca cara tafsir bacaan dan semak direktori Trusted Company untuk pengguna Malaysia.",
+  title: "Tips Mega888 Malaysia 2026 | Scanner RTP, Panduan & Semak Ejen",
+  description: "Tips Mega888 Malaysia: semak bacaan RTP katalog, baca panduan main yang jujur, dan semak ejen sebelum deposit. Rujukan untuk pengguna Malaysia.",
   openGraph: {
-    title: "Scanner RTP Slot Mega888 Malaysia | Simulasi Katalog",
-    description: "Semak simulasi RTP slot Mega888 berdasarkan julat katalog. Baca cara tafsir bacaan dan semak direktori Trusted Company untuk pengguna Malaysia.",
+    title: "Tips Mega888 Malaysia 2026 | Scanner RTP, Panduan & Semak Ejen",
+    description: "Tips Mega888 Malaysia: semak bacaan RTP katalog, baca panduan main yang jujur, dan semak ejen sebelum deposit. Rujukan untuk pengguna Malaysia.",
     url: "https://tipsmega888.com/",
     siteName: "Tips Mega888",
     locale: "ms_MY",
@@ -25,8 +25,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image" as const,
-    title: "Scanner RTP Slot Mega888 Malaysia | Simulasi Katalog",
-    description: "Semak simulasi RTP slot Mega888 berdasarkan julat katalog. Baca cara tafsir bacaan dan semak direktori Trusted Company untuk pengguna Malaysia.",
+    title: "Tips Mega888 Malaysia 2026 | Scanner RTP, Panduan & Semak Ejen",
+    description: "Tips Mega888 Malaysia: semak bacaan RTP katalog, baca panduan main yang jujur, dan semak ejen sebelum deposit. Rujukan untuk pengguna Malaysia.",
     images: ["https://tipsmega888.com/wins/win-4.jpg"],
   },
   alternates: {
