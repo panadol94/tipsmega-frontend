@@ -273,6 +273,11 @@ export default function TipsMega888Page() {
             ["/tips-mega888-hari-ini", "Tips Mega888 hari ini: semak data, elak tergesa"],
             ["/tips-menang-mega888", "Tips menang Mega888: apa yang boleh dikawal"],
             ["/tips-main-mega888-untuk-pemula", "Tips main Mega888 untuk pemula: 6 langkah"],
+            ["/cara-menang-mega888", "Cara menang Mega888: RTP, sesi & peraturan 15 spin"],
+            ["/cara-hack-mega888", "Cara hack Mega888: kenapa semua hack itu scam"],
+            ["/mega888-test-id", "Mega888 test ID: akaun demo & hadnya"],
+            ["/company-mega888", "Company Mega888: siapa di sebalik jenama"],
+            ["/mega888-casino", "Mega888 casino: permainan, deposit & pengeluaran"],
           ].map(([href, label]) => (
             <Link key={href} href={href} style={{ ...card, display: "block", color: "#e2e8f0", textDecoration: "none", fontSize: "0.95rem" }}>
               {label} →
