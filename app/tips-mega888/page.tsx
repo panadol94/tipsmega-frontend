@@ -267,6 +267,19 @@ export default function TipsMega888Page() {
           ))}
         </div>
 
+        <h2 style={h2}>Panduan lanjutan dalam cluster ini</h2>
+        <div style={{ display: "grid", gap: "0.6rem", marginBottom: "0.5rem" }}>
+          {[
+            ["/tips-mega888-hari-ini", "Tips Mega888 hari ini: semak data, elak tergesa"],
+            ["/tips-menang-mega888", "Tips menang Mega888: apa yang boleh dikawal"],
+            ["/tips-main-mega888-untuk-pemula", "Tips main Mega888 untuk pemula: 6 langkah"],
+          ].map(([href, label]) => (
+            <Link key={href} href={href} style={{ ...card, display: "block", color: "#e2e8f0", textDecoration: "none", fontSize: "0.95rem" }}>
+              {label} →
+            </Link>
+          ))}
+        </div>
+
         <h2 style={h2}>Teruskan membaca</h2>
         <div style={{ display: "grid", gap: "0.6rem" }}>
           {SECTION_LINKS.map((l) => (
