@@ -575,6 +575,12 @@ export default function HomeClient() {
                                     <p className="mt-3 max-w-xl text-sm leading-6 text-white/68 sm:text-base">
                                         Semak bacaan indikatif berasaskan katalog. Ini simulasi rujukan, bukan RTP langsung operator atau ramalan kemenangan.
                                     </p>
+                                    <Link
+                                        href="/tips-mega888"
+                                        className="mt-3 inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-[0.16em] text-amber-300/90 hover:text-amber-200"
+                                    >
+                                        💡 Baca Tips Mega888 →
+                                    </Link>
                                 </div>
                                 <div className="grid grid-cols-3 gap-2 max-w-md">
                                     {[

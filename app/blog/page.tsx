@@ -120,6 +120,18 @@ export default function BlogPage() {
             >
               🧭 Mega888 Hub
             </Link>
+            <Link
+              href="/tips-mega888"
+              style={{
+                display: "inline-flex", alignItems: "center", gap: 6,
+                padding: "7px 14px", borderRadius: 999, marginLeft: 8,
+                border: "1px solid rgba(239,68,68,0.3)",
+                color: "#ef4444", fontWeight: 700, fontSize: "0.82rem",
+                textDecoration: "none", background: "rgba(239,68,68,0.06)",
+              }}
+            >
+              💡 Tips Mega888
+            </Link>
           </div>
         </header>
 

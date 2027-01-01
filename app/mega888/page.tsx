@@ -38,6 +38,7 @@ export const metadata = {
 };
 
 const HUB_LINKS = [
+  {title: "Tips Mega888: Panduan Main, RTP & Elak Scam", href: "/tips-mega888", note: "Halaman utama tips: pengurusan modal sesi, saiz pertaruhan, bacaan RTP, semakan ejen dan tanda tawaran palsu."},
   {title: "Mega888 Withdraw: Status Bukan Bukti Penerimaan", href: "/blog/mega888-withdraw-cepat-malaysia-2026", note: "Bezakan kredit bonus, syarat turnover dan bukti penerimaan wang; jangan tambah nilai untuk menguji janji pengeluaran."},
   {title: "Mega888 Test ID: Demo Bukan Bukti Menang", href: "/blog/mega888-test-id-percuma-cara-guna-2026", note: "Bezakan label demo, kredit dan ramalan hasil. Kad semakan serta contoh rekaan tanpa deposit percubaan."},
   {title: "Mega888 Modal Kecil: Risiko Tambah Nilai dan Mengejar Kerugian", href: "/blog/game-mega888-untuk-pemula-modal-kecil", note: "Masa dan wang yang sudah digunakan bukan kewajipan meneruskan. Fahami kos hangus, respons kepada desakan dan beza berhenti dengan membuat aduan."},
